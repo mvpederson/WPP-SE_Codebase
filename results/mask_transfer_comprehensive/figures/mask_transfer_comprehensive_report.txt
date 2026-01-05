@@ -1,0 +1,246 @@
+========================================================================================================================
+MASK TRANSFER EXPERIMENTS: COMPREHENSIVE REPORT
+========================================================================================================================
+Generated: 2026-01-02 17:01:39
+
+RESEARCH QUESTION:
+------------------------------------------------------------
+  Do WPP-SE's learned masks identify:
+  1. Inherently important components (work without retraining)?
+  2. Components that can be retrained to recover performance?
+  3. Better structures than random or magnitude-based masks?
+
+CONDITIONS TESTED:
+------------------------------------------------------------
+  fresh:           Fresh model + mask (no training at all)
+  fresh_ft:        Fresh model + mask + fine-tune after
+  pretrained:      Pretrain first + mask (no fine-tune after)
+  pretrained_ft:   Pretrain first + mask + fine-tune after
+
+MASK TYPES:
+------------------------------------------------------------
+  wpp_se:     Learned masks from WPP-SE training
+  random:     Random masks at same sparsity
+  magnitude:  Magnitude-based pruning masks
+
+
+========================================================================================================================
+COMPREHENSIVE MASK TRANSFER RESULTS
+========================================================================================================================
+
+####################################################################################################
+# MODEL: BERT-BASE
+####################################################################################################
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+SPARSITY: 30%
+────────────────────────────────────────────────────────────────────────────────────────────────────
+Mask Type                      fresh        fresh_ft      pretrained   pretrained_ft
+----------------------------------------------------------------------------------------------------
+WPP-SE (Learned)               50.1%           90.0%           91.6%           91.3%
+Random Mask                    50.9%           91.4%           83.6%           88.8%
+Magnitude-based                62.0%           90.5%           87.7%           90.9%
+
+  Key Comparisons:
+    ~ WPP-SE vs Random (fresh): -0.8% (Similar)
+    ✗ WPP-SE vs Magnitude (fresh): -11.9% (Magnitude better)
+    → WPP-SE fine-tuning recovery: +39.9%
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+SPARSITY: 50%
+────────────────────────────────────────────────────────────────────────────────────────────────────
+Mask Type                      fresh        fresh_ft      pretrained   pretrained_ft
+----------------------------------------------------------------------------------------------------
+WPP-SE (Learned)               50.1%           90.0%           91.6%           91.3%
+Random Mask                    50.9%           90.8%           51.1%           90.5%
+Magnitude-based                49.1%           88.4%           50.9%           90.6%
+
+  Key Comparisons:
+    ~ WPP-SE vs Random (fresh): -0.8% (Similar)
+    ✓ WPP-SE vs Magnitude (fresh): +1.0% (WPP-SE better)
+    → WPP-SE fine-tuning recovery: +39.9%
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+SPARSITY: 70%
+────────────────────────────────────────────────────────────────────────────────────────────────────
+Mask Type                      fresh        fresh_ft      pretrained   pretrained_ft
+----------------------------------------------------------------------------------------------------
+WPP-SE (Learned)               50.1%           90.0%           91.6%           91.3%
+Random Mask                    50.9%           88.2%           50.9%           89.1%
+Magnitude-based                49.1%           88.9%           50.9%           88.6%
+
+  Key Comparisons:
+    ~ WPP-SE vs Random (fresh): -0.8% (Similar)
+    ✓ WPP-SE vs Magnitude (fresh): +1.0% (WPP-SE better)
+    → WPP-SE fine-tuning recovery: +39.9%
+
+####################################################################################################
+# MODEL: PYTHIA-410M
+####################################################################################################
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+SPARSITY: 30%
+────────────────────────────────────────────────────────────────────────────────────────────────────
+Mask Type                      fresh        fresh_ft      pretrained   pretrained_ft
+----------------------------------------------------------------------------------------------------
+WPP-SE (Learned)               47.5%           86.0%           87.2%           87.3%
+Random Mask                    53.0%           85.2%           85.2%           88.5%
+Magnitude-based                48.6%           86.4%           85.9%           86.9%
+
+  Key Comparisons:
+    ✗ WPP-SE vs Random (fresh): -5.5% (Random better)
+    ✗ WPP-SE vs Magnitude (fresh): -1.1% (Magnitude better)
+    → WPP-SE fine-tuning recovery: +38.5%
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+SPARSITY: 50%
+────────────────────────────────────────────────────────────────────────────────────────────────────
+Mask Type                      fresh        fresh_ft      pretrained   pretrained_ft
+----------------------------------------------------------------------------------------------------
+WPP-SE (Learned)               47.5%           86.0%           87.2%           87.3%
+Random Mask                    52.6%           86.6%           69.5%           86.8%
+Magnitude-based                47.8%           83.8%           55.3%           86.5%
+
+  Key Comparisons:
+    ✗ WPP-SE vs Random (fresh): -5.2% (Random better)
+    ~ WPP-SE vs Magnitude (fresh): -0.3% (Similar)
+    → WPP-SE fine-tuning recovery: +38.5%
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+SPARSITY: 70%
+────────────────────────────────────────────────────────────────────────────────────────────────────
+Mask Type                      fresh        fresh_ft      pretrained   pretrained_ft
+----------------------------------------------------------------------------------------------------
+WPP-SE (Learned)               47.5%           86.0%           87.2%           87.3%
+Random Mask                    50.2%           85.8%           55.7%           84.6%
+Magnitude-based                52.2%           84.7%           57.0%           86.1%
+
+  Key Comparisons:
+    ✗ WPP-SE vs Random (fresh): -2.8% (Random better)
+    ✗ WPP-SE vs Magnitude (fresh): -4.7% (Magnitude better)
+    → WPP-SE fine-tuning recovery: +38.5%
+
+####################################################################################################
+# MODEL: GPT-2 MEDIUM
+####################################################################################################
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+SPARSITY: 30%
+────────────────────────────────────────────────────────────────────────────────────────────────────
+Mask Type                      fresh        fresh_ft      pretrained   pretrained_ft
+----------------------------------------------------------------------------------------------------
+WPP-SE (Learned)               50.9%           93.3%           92.1%           93.3%
+Random Mask                    49.1%           92.8%           92.9%           92.2%
+Magnitude-based                49.1%           91.2%           89.0%           90.5%
+
+  Key Comparisons:
+    ✓ WPP-SE vs Random (fresh): +1.8% (WPP-SE better)
+    ✓ WPP-SE vs Magnitude (fresh): +1.8% (WPP-SE better)
+    → WPP-SE fine-tuning recovery: +42.4%
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+SPARSITY: 50%
+────────────────────────────────────────────────────────────────────────────────────────────────────
+Mask Type                      fresh        fresh_ft      pretrained   pretrained_ft
+----------------------------------------------------------------------------------------------------
+WPP-SE (Learned)               50.9%           93.3%           92.1%           93.3%
+Random Mask                    49.1%           84.7%           63.2%           89.3%
+Magnitude-based                49.2%           90.6%           69.7%           89.9%
+
+  Key Comparisons:
+    ✓ WPP-SE vs Random (fresh): +1.8% (WPP-SE better)
+    ✓ WPP-SE vs Magnitude (fresh): +1.7% (WPP-SE better)
+    → WPP-SE fine-tuning recovery: +42.4%
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+SPARSITY: 70%
+────────────────────────────────────────────────────────────────────────────────────────────────────
+Mask Type                      fresh        fresh_ft      pretrained   pretrained_ft
+----------------------------------------------------------------------------------------------------
+WPP-SE (Learned)               50.9%           93.3%           92.1%           93.3%
+Random Mask                    48.7%           81.3%           54.8%           84.1%
+Magnitude-based                51.0%           82.3%           47.9%           83.7%
+
+  Key Comparisons:
+    ✓ WPP-SE vs Random (fresh): +2.2% (WPP-SE better)
+    ~ WPP-SE vs Magnitude (fresh): -0.1% (Similar)
+    → WPP-SE fine-tuning recovery: +42.4%
+
+
+========================================================================================================================
+KEY FINDINGS
+========================================================================================================================
+
+BERT-BASE
+------------------------------------------------------------
+
+  1. INHERENT IMPORTANCE (Fresh condition, no training):
+     WPP-SE avg: 50.1%, Random avg: 50.9%
+     ~ No significant difference (-0.8%)
+       → Masks do NOT preserve inherent importance without training
+
+  2. RECOVERABILITY (Fine-tuning after masking):
+     Average recovery: +39.9%
+     ✓ Masked components CAN be effectively retrained
+
+  3. FINAL PERFORMANCE (Fresh + Fine-tune):
+     WPP-SE: 90.0%
+
+PYTHIA-410M
+------------------------------------------------------------
+
+  1. INHERENT IMPORTANCE (Fresh condition, no training):
+     WPP-SE avg: 47.5%, Random avg: 51.9%
+     ~ No significant difference (-4.5%)
+       → Masks do NOT preserve inherent importance without training
+
+  2. RECOVERABILITY (Fine-tuning after masking):
+     Average recovery: +38.5%
+     ✓ Masked components CAN be effectively retrained
+
+  3. FINAL PERFORMANCE (Fresh + Fine-tune):
+     WPP-SE: 86.0%
+
+GPT-2 MEDIUM
+------------------------------------------------------------
+
+  1. INHERENT IMPORTANCE (Fresh condition, no training):
+     WPP-SE avg: 50.9%, Random avg: 49.0%
+     ~ No significant difference (+1.9%)
+       → Masks do NOT preserve inherent importance without training
+
+  2. RECOVERABILITY (Fine-tuning after masking):
+     Average recovery: +42.4%
+     ✓ Masked components CAN be effectively retrained
+
+  3. FINAL PERFORMANCE (Fresh + Fine-tune):
+     WPP-SE: 93.3%
+
+
+========================================================================================================================
+CONCLUSIONS
+========================================================================================================================
+
+  Based on the comprehensive mask transfer experiments:
+
+  1. INHERENT IMPORTANCE (fresh condition):
+     - If WPP-SE >> Random in fresh: Learned masks find genuinely important components
+     - If WPP-SE ≈ Random in fresh: No inherent importance signal from learned masking
+
+  2. RECOVERABILITY (fresh_ft vs fresh):
+     - Large improvement: Components are easy to retrain
+     - Small improvement: Masking damages model significantly
+
+  3. PRETRAINING EFFECT (pretrained vs fresh):
+     - If pretrained >> fresh: Pretraining before masking helps preserve structure
+     - If pretrained ≈ fresh: Masking destroys learned structure anyway
+
+  4. MASK TYPE COMPARISON:
+     - WPP-SE > Magnitude: Learned gating finds better structures than weight magnitude
+     - WPP-SE ≈ Magnitude: Weight magnitude is a sufficient heuristic
+     - WPP-SE > Random: Learned gating provides value over random selection
+
+
+========================================================================================================================
+END OF REPORT
+========================================================================================================================

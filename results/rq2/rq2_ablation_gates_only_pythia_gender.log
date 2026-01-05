@@ -1,0 +1,35 @@
+[info] Device: cuda
+[info] Model: EleutherAI/pythia-410m
+[info] Dataset: blog_authorship_prepared
+[info] Method: ablation_gates_only
+[info] Loaded dataset from disk: blog_authorship_prepared
+[info] Train size: 50000, Test size: 5000
+
+============================================================
+Running method: ablation_gates_only
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 292, gate_params: 48
+[info] total_gates=768, final_target_active=384.0, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=2.3415, sparsity_loss=0.000001, weighted=0.000017, l0=384.7, target=384.0
+  [step 1000] loss=1.8267, sparsity_loss=0.000004, weighted=0.000074, l0=382.5, target=384.0
+  [step 1500] loss=2.1255, sparsity_loss=0.000004, weighted=0.000076, l0=382.5, target=384.0
+  [step 2000] loss=1.8864, sparsity_loss=0.000003, weighted=0.000052, l0=382.8, target=384.0
+  [step 2500] loss=2.5933, sparsity_loss=0.000003, weighted=0.000059, l0=382.7, target=384.0
+  [step 3000] loss=1.9413, sparsity_loss=0.000004, weighted=0.000085, l0=382.4, target=384.0
+[epoch 1] val_acc: 39.92%, active_gates: 383.5/768, actual_sparsity: 50.1%
+
+[info] Evaluating attribute inference attack...
+[result] Probe accuracy: 56.06%
+
+[ok] Results saved to rq2_ablation_gates_only_pythia_gender.json
+
+============================================================
+SUMMARY
+============================================================
+Method:                ablation_gates_only
+Task accuracy:         39.92%
+Probe accuracy:        56.06% (lower = better privacy)
+Final sparsity:        54.3%
+Active gates:          351/768

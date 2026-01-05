@@ -1,0 +1,26 @@
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2 and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[info] Device: cuda:0
+[info] Model: gpt2
+[info] Dataset: blog_authorship_age_prepared
+[info] Method: ablation_projection_only
+[info] Loaded dataset from disk: blog_authorship_age_prepared
+[info] Train size: 50000, Test size: 5000
+
+============================================================
+Running method: ablation_projection_only
+============================================================
+[info] Building sensitive basis for projection...
+
+[info] Evaluating attribute inference attack...
+[result] Probe accuracy: 58.72%
+
+[ok] Results saved to results/rq2/rq2_ablation_projection_only_gpt2_age.json
+
+============================================================
+SUMMARY
+============================================================
+Method:                ablation_projection_only
+Task accuracy:         35.52%
+Probe accuracy:        58.72% (lower = better privacy)
+Final sparsity:        0.0%

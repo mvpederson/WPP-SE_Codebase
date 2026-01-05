@@ -1,0 +1,25 @@
+[info] Device: cuda
+[info] Model: EleutherAI/pythia-410m
+[info] Dataset: blog_authorship_age_prepared
+[info] Method: random
+[info] Loaded dataset from disk: blog_authorship_age_prepared
+[info] Train size: 50000, Test size: 5000
+
+============================================================
+Running method: random
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[info] Evaluating attribute inference attack...
+[result] Probe accuracy: 53.88%
+
+[ok] Results saved to rq2_random_pythia_age.json
+
+============================================================
+SUMMARY
+============================================================
+Method:                random
+Task accuracy:         37.42%
+Probe accuracy:        53.88% (lower = better privacy)
+Final sparsity:        50.0%

@@ -1,0 +1,27 @@
+[info] Device: cuda:0
+[info] Model: gpt2
+[info] Dataset: blog_authorship_prepared
+[info] Method: dense
+[info] Loaded dataset from disk: blog_authorship_prepared
+[info] Train size: 50000, Test size: 5000
+Map:   0%|          | 0/50000 [00:00<?, ? examples/s]Map:   2%|▏         | 1000/50000 [00:00<00:07, 6743.06 examples/s]Map:   4%|▍         | 2000/50000 [00:00<00:05, 8300.47 examples/s]Map:   8%|▊         | 4000/50000 [00:00<00:05, 8557.58 examples/s]Map:  12%|█▏        | 6000/50000 [00:00<00:04, 8999.84 examples/s]Map:  16%|█▌        | 8000/50000 [00:00<00:04, 9407.79 examples/s]Map:  20%|██        | 10000/50000 [00:01<00:04, 9672.83 examples/s]Map:  22%|██▏       | 11000/50000 [00:01<00:04, 9314.51 examples/s]Map:  24%|██▍       | 12000/50000 [00:01<00:04, 9270.37 examples/s]Map:  26%|██▌       | 13000/50000 [00:01<00:03, 9337.61 examples/s]Map:  28%|██▊       | 14000/50000 [00:01<00:04, 8434.03 examples/s]Map:  30%|███       | 15000/50000 [00:01<00:04, 8398.06 examples/s]Map:  32%|███▏      | 16000/50000 [00:01<00:03, 8761.57 examples/s]Map:  36%|███▌      | 18000/50000 [00:01<00:03, 9232.89 examples/s]Map:  38%|███▊      | 19000/50000 [00:02<00:03, 9006.05 examples/s]Map:  40%|████      | 20000/50000 [00:02<00:03, 9052.08 examples/s]Map:  42%|████▏     | 21000/50000 [00:02<00:03, 9165.33 examples/s]Map:  46%|████▌     | 23000/50000 [00:02<00:02, 9493.76 examples/s]Map:  50%|█████     | 25000/50000 [00:02<00:02, 9792.60 examples/s]Map:  52%|█████▏    | 26000/50000 [00:02<00:02, 9468.33 examples/s]Map:  54%|█████▍    | 27000/50000 [00:02<00:02, 9357.04 examples/s]Map:  56%|█████▌    | 28000/50000 [00:03<00:02, 9426.56 examples/s]Map:  58%|█████▊    | 29000/50000 [00:03<00:02, 9158.90 examples/s]Map:  60%|██████    | 30000/50000 [00:03<00:02, 9093.38 examples/s]Map:  62%|██████▏   | 31000/50000 [00:03<00:02, 8965.42 examples/s]Map:  64%|██████▍   | 32000/50000 [00:03<00:01, 9140.69 examples/s]Map:  66%|██████▌   | 33000/50000 [00:03<00:01, 8733.71 examples/s]Map:  68%|██████▊   | 34000/50000 [00:03<00:01, 9043.69 examples/s]Map:  72%|███████▏  | 36000/50000 [00:03<00:01, 9519.46 examples/s]Map:  74%|███████▍  | 37000/50000 [00:04<00:01, 9599.34 examples/s]Map:  76%|███████▌  | 38000/50000 [00:04<00:01, 9668.95 examples/s]Map:  80%|████████  | 40000/50000 [00:04<00:01, 9892.22 examples/s]Map:  82%|████████▏ | 41000/50000 [00:04<00:00, 9723.29 examples/s]Map:  84%|████████▍ | 42000/50000 [00:04<00:00, 9202.07 examples/s]Map:  86%|████████▌ | 43000/50000 [00:04<00:00, 9311.41 examples/s]Map:  88%|████████▊ | 44000/50000 [00:04<00:00, 8632.32 examples/s]Map:  90%|█████████ | 45000/50000 [00:04<00:00, 8916.87 examples/s]Map:  94%|█████████▍| 47000/50000 [00:05<00:00, 9368.63 examples/s]Map:  96%|█████████▌| 48000/50000 [00:05<00:00, 9439.43 examples/s]Map:  98%|█████████▊| 49000/50000 [00:05<00:00, 9575.91 examples/s]Map: 100%|██████████| 50000/50000 [00:05<00:00, 9492.69 examples/s]Map: 100%|██████████| 50000/50000 [00:05<00:00, 9157.22 examples/s]
+Map:   0%|          | 0/5000 [00:00<?, ? examples/s]Map:  20%|██        | 1000/5000 [00:00<00:00, 9383.50 examples/s]Map:  40%|████      | 2000/5000 [00:00<00:00, 9646.79 examples/s]Map:  60%|██████    | 3000/5000 [00:00<00:00, 9501.09 examples/s]Map:  80%|████████  | 4000/5000 [00:00<00:00, 8963.74 examples/s]Map: 100%|██████████| 5000/5000 [00:00<00:00, 8715.75 examples/s]Map: 100%|██████████| 5000/5000 [00:00<00:00, 8892.92 examples/s]
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2 and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+============================================================
+Running method: dense
+============================================================
+
+[info] Evaluating attribute inference attack...
+[result] Probe accuracy: 61.14%
+
+[ok] Results saved to results/rq2/rq2_dense_gpt2_gender.json
+
+============================================================
+SUMMARY
+============================================================
+Method:                dense
+Task accuracy:         35.78%
+Probe accuracy:        61.14% (lower = better privacy)
+Final sparsity:        0.0%

@@ -1,0 +1,21 @@
+\begin{table}[h]
+\centering
+\caption{RQ1 Results at ~50\% Sparsity}
+\begin{tabular}{lccccccccc}
+\toprule
+Method & \multicolumn{3}{c}{Pythia-410M} & \multicolumn{3}{c}{GPT-2 Medium} & \multicolumn{3}{c}{BERT-base} \\
+ & Acc & MI & Sp & Acc & MI & Sp & Acc & MI & Sp \\
+\midrule
+Gates Only & 88.4 & 0.051 & 51 & -- & -- & -- & -- & -- & -- \\
+No Privacy (Baseline) & 87.5 & 0.051 & 0 & 93.8 & 0.004 & 0 & -- & -- & -- \\
+Projection Only & 88.5 & 0.043 & 0 & 93.7 & 0.002 & 0 & -- & -- & -- \\
+Random Gates & 51.6 & 0.161 & 50 & 48.1 & 0.025 & 50 & -- & -- & -- \\
+Knowledge Distillation & 80.7 & 0.060 & 43 & 81.0 & 0.002 & 43 & -- & -- & -- \\
+Low-Rank Factorization & 51.1 & 0.021 & 60 & 91.3 & 0.007 & 0 & 78.9 & 0.004 & 55 \\
+Magnitude Pruning & 86.0 & 0.013 & 50 & 50.9 & 0.000 & 50 & -- & -- & -- \\
+Random Pruning & 50.8 & 0.014 & 50 & 49.1 & 0.005 & 50 & -- & -- & -- \\
+Structured Pruning & 49.1 & 0.024 & 50 & 75.3 & 0.005 & 50 & 78.2 & 0.036 & 50 \\
+WPP-SE (Ours) & 87.7 & 0.032 & 52 & 93.7 & 0.007 & 44 & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

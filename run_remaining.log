@@ -1,0 +1,53 @@
+nohup: ignoring input
+run_remaining.sh: line 4: cd: /mnt/user-data/outputs: No such file or directory
+==============================================
+REMAINING EXPERIMENTS
+==============================================
+
+[1] Re-running failed RQ1 experiments...
+  - RQ1 factorization BERT
+  - RQ1 ablation_gates_only GPT-2
+
+[2] Running RQ1 Pythia (all methods)...
+  - RQ1 wpp_se Pythia
+  - RQ1 magnitude Pythia
+  - RQ1 random Pythia
+  - RQ1 structured Pythia
+  - RQ1 factorization Pythia
+  - RQ1 distillation Pythia
+  - RQ1 ablation_gates_only Pythia
+  - RQ1 ablation_projection_only Pythia
+  - RQ1 ablation_random_gates Pythia
+  - RQ1 ablation_no_privacy Pythia
+
+[3] Running RQ2 GPT-2...
+  - RQ2 wpp_se GPT-2 gender
+  - RQ2 magnitude GPT-2 gender
+  - RQ2 random GPT-2 gender
+  - RQ2 dense GPT-2 gender
+  - RQ2 ablation_gates_only GPT-2 gender
+  - RQ2 ablation_projection_only GPT-2 gender
+  - RQ2 wpp_se GPT-2 age
+  - RQ2 magnitude GPT-2 age
+  - RQ2 random GPT-2 age
+  - RQ2 dense GPT-2 age
+  - RQ2 ablation_gates_only GPT-2 age
+  - RQ2 ablation_projection_only GPT-2 age
+
+[4] Running RQ2 Pythia...
+  - RQ2 wpp_se Pythia gender
+  - RQ2 magnitude Pythia gender
+  - RQ2 random Pythia gender
+  - RQ2 dense Pythia gender
+  - RQ2 ablation_gates_only Pythia gender
+  - RQ2 ablation_projection_only Pythia gender
+  - RQ2 wpp_se Pythia age
+  - RQ2 magnitude Pythia age
+  - RQ2 random Pythia age
+  - RQ2 dense Pythia age
+  - RQ2 ablation_gates_only Pythia age
+  - RQ2 ablation_projection_only Pythia age
+
+==============================================
+ALL REMAINING EXPERIMENTS COMPLETE
+==============================================

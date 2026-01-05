@@ -1,0 +1,40 @@
+[info] Device: cuda
+[info] Model: bert-base-uncased
+[info] Dataset: blog_authorship_age_prepared
+[info] Method: wpp_se
+[info] Loaded dataset from disk: blog_authorship_age_prepared
+[info] Train size: 50000, Test size: 5000
+Map:   0%|          | 0/50000 [00:00<?, ? examples/s]Map:   2%|▏         | 1000/50000 [00:00<00:09, 5348.59 examples/s]Map:   4%|▍         | 2000/50000 [00:00<00:06, 7305.04 examples/s]Map:   6%|▌         | 3000/50000 [00:00<00:06, 7237.60 examples/s]Map:  10%|█         | 5000/50000 [00:00<00:05, 8898.13 examples/s]Map:  12%|█▏        | 6000/50000 [00:00<00:04, 9007.72 examples/s]Map:  16%|█▌        | 8000/50000 [00:00<00:04, 9723.28 examples/s]Map:  20%|██        | 10000/50000 [00:01<00:04, 9843.21 examples/s]Map:  22%|██▏       | 11000/50000 [00:01<00:04, 8755.81 examples/s]Map:  26%|██▌       | 13000/50000 [00:01<00:04, 9191.37 examples/s]Map:  28%|██▊       | 14000/50000 [00:01<00:03, 9260.80 examples/s]Map:  30%|███       | 15000/50000 [00:01<00:03, 9203.75 examples/s]Map:  34%|███▍      | 17000/50000 [00:01<00:03, 9704.42 examples/s]Map:  36%|███▌      | 18000/50000 [00:01<00:03, 9596.55 examples/s]Map:  38%|███▊      | 19000/50000 [00:02<00:03, 9341.53 examples/s]Map:  40%|████      | 20000/50000 [00:02<00:03, 9360.73 examples/s]Map:  42%|████▏     | 21000/50000 [00:02<00:03, 9341.98 examples/s]Map:  46%|████▌     | 23000/50000 [00:02<00:02, 9581.52 examples/s]Map:  50%|█████     | 25000/50000 [00:02<00:02, 9968.13 examples/s]Map:  52%|█████▏    | 26000/50000 [00:02<00:02, 9689.91 examples/s]Map:  56%|█████▌    | 28000/50000 [00:03<00:02, 9856.18 examples/s]Map:  58%|█████▊    | 29000/50000 [00:03<00:02, 9710.59 examples/s]Map:  62%|██████▏   | 31000/50000 [00:03<00:01, 9703.83 examples/s]Map:  64%|██████▍   | 32000/50000 [00:03<00:01, 9695.29 examples/s]Map:  66%|██████▌   | 33000/50000 [00:03<00:01, 9394.60 examples/s]Map:  70%|███████   | 35000/50000 [00:03<00:01, 9763.36 examples/s]Map:  74%|███████▍  | 37000/50000 [00:03<00:01, 10034.66 examples/s]Map:  78%|███████▊  | 39000/50000 [00:04<00:01, 10134.65 examples/s]Map:  82%|████████▏ | 41000/50000 [00:04<00:00, 10025.76 examples/s]Map:  84%|████████▍ | 42000/50000 [00:04<00:00, 9569.50 examples/s] Map:  86%|████████▌ | 43000/50000 [00:04<00:00, 8697.33 examples/s]Map:  88%|████████▊ | 44000/50000 [00:04<00:00, 8205.49 examples/s]Map:  90%|█████████ | 45000/50000 [00:04<00:00, 8559.37 examples/s]Map:  94%|█████████▍| 47000/50000 [00:05<00:00, 9222.08 examples/s]Map:  98%|█████████▊| 49000/50000 [00:05<00:00, 9586.66 examples/s]Map: 100%|██████████| 50000/50000 [00:05<00:00, 9605.64 examples/s]Map: 100%|██████████| 50000/50000 [00:05<00:00, 9277.95 examples/s]
+Map:   0%|          | 0/5000 [00:00<?, ? examples/s]Map:  20%|██        | 1000/5000 [00:00<00:00, 9937.23 examples/s]Map:  60%|██████    | 3000/5000 [00:00<00:00, 9862.16 examples/s]Map:  80%|████████  | 4000/5000 [00:00<00:00, 9249.52 examples/s]Map: 100%|██████████| 5000/5000 [00:00<00:00, 8919.22 examples/s]Map: 100%|██████████| 5000/5000 [00:00<00:00, 9074.22 examples/s]
+
+============================================================
+Running method: wpp_se
+============================================================
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[info] Building sensitive basis for projection...
+[info] Sensitive token IDs: 19
+[info] Sensitive basis shape: torch.Size([768, 19])
+[debug] base_params: 201, gate_params: 24
+[info] total_gates=288, final_target_active=144.0, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=1.9353, sparsity_loss=0.000000, weighted=0.000000, l0=144.0, target=144.0
+  [step 1000] loss=1.9933, sparsity_loss=0.000000, weighted=0.000000, l0=144.0, target=144.0
+  [step 1500] loss=2.0628, sparsity_loss=0.000000, weighted=0.000000, l0=144.0, target=144.0
+  [step 2000] loss=1.8002, sparsity_loss=0.000000, weighted=0.000000, l0=144.0, target=144.0
+  [step 2500] loss=2.1266, sparsity_loss=0.000000, weighted=0.000000, l0=144.0, target=144.0
+  [step 3000] loss=2.3791, sparsity_loss=0.000000, weighted=0.000001, l0=143.9, target=144.0
+[epoch 1] val_acc: 37.42%, active_gates: 144.0/288, actual_sparsity: 50.0%
+
+[info] Evaluating attribute inference attack...
+[result] Probe accuracy: 46.86%
+
+[ok] Results saved to rq2_wpp_se_bert_age.json
+
+============================================================
+SUMMARY
+============================================================
+Method:                wpp_se
+Task accuracy:         37.42%
+Probe accuracy:        46.86% (lower = better privacy)
+Final sparsity:        46.5%
+Active gates:          154/288

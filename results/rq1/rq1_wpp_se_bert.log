@@ -1,0 +1,92 @@
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+============================================================
+Method: wpp_se, target_sparsity: 0.1
+============================================================
+[debug] base_params: 201, gate_params: 24
+[info] total_gates=288, final_target_active=259.2, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.3900, sparsity_loss=0.001805, weighted=0.036104, l0=271.4, target=259.2
+  [step 1000] loss=0.2556, sparsity_loss=0.001939, weighted=0.038786, l0=271.9, target=259.2
+  [step 1500] loss=0.0599, sparsity_loss=0.001688, weighted=0.033757, l0=271.0, target=259.2
+  [step 2000] loss=0.3161, sparsity_loss=0.001131, weighted=0.022629, l0=268.9, target=259.2
+  [step 2500] loss=0.0351, sparsity_loss=0.000203, weighted=0.004050, l0=263.3, target=259.2
+  [step 3000] loss=0.0316, sparsity_loss=0.000018, weighted=0.000351, l0=258.0, target=259.2
+  [step 3500] loss=0.0340, sparsity_loss=0.000270, weighted=0.005402, l0=254.5, target=259.2
+  [step 4000] loss=0.0734, sparsity_loss=0.000360, weighted=0.007191, l0=253.7, target=259.2
+[epoch 1] val_acc: 91.28%, active_gates: 254.5/288, actual_sparsity: 11.6%
+[RESULT] target=10%, acc=91.28%
+
+============================================================
+Method: wpp_se, target_sparsity: 0.3
+============================================================
+[debug] base_params: 201, gate_params: 24
+[info] total_gates=288, final_target_active=201.6, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.9321, sparsity_loss=0.001001, weighted=0.020023, l0=210.7, target=201.6
+  [step 1000] loss=0.0595, sparsity_loss=0.000829, weighted=0.016577, l0=209.9, target=201.6
+  [step 1500] loss=0.3264, sparsity_loss=0.000552, weighted=0.011038, l0=208.4, target=201.6
+  [step 2000] loss=0.2188, sparsity_loss=0.000196, weighted=0.003911, l0=205.6, target=201.6
+  [step 2500] loss=0.2420, sparsity_loss=0.000122, weighted=0.002434, l0=204.8, target=201.6
+  [step 3000] loss=0.1161, sparsity_loss=0.000102, weighted=0.002049, l0=204.5, target=201.6
+  [step 3500] loss=0.1104, sparsity_loss=0.000101, weighted=0.002016, l0=204.5, target=201.6
+  [step 4000] loss=0.1674, sparsity_loss=0.000114, weighted=0.002274, l0=204.7, target=201.6
+[epoch 1] val_acc: 90.94%, active_gates: 204.5/288, actual_sparsity: 29.0%
+[RESULT] target=30%, acc=90.94%
+
+============================================================
+Method: wpp_se, target_sparsity: 0.5
+============================================================
+[debug] base_params: 201, gate_params: 24
+[info] total_gates=288, final_target_active=144.0, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.5762, sparsity_loss=0.000219, weighted=0.004372, l0=148.3, target=144.0
+  [step 1000] loss=0.2645, sparsity_loss=0.000030, weighted=0.000604, l0=145.6, target=144.0
+  [step 1500] loss=0.2175, sparsity_loss=0.000000, weighted=0.000001, l0=144.1, target=144.0
+  [step 2000] loss=0.3658, sparsity_loss=0.000017, weighted=0.000332, l0=142.8, target=144.0
+  [step 2500] loss=0.3872, sparsity_loss=0.000013, weighted=0.000261, l0=143.0, target=144.0
+  [step 3000] loss=0.0875, sparsity_loss=0.000013, weighted=0.000267, l0=142.9, target=144.0
+  [step 3500] loss=0.2872, sparsity_loss=0.000007, weighted=0.000138, l0=143.2, target=144.0
+  [step 4000] loss=0.1360, sparsity_loss=0.000000, weighted=0.000004, l0=143.9, target=144.0
+[epoch 1] val_acc: 87.16%, active_gates: 143.7/288, actual_sparsity: 50.1%
+[RESULT] target=50%, acc=87.16%
+
+============================================================
+Method: wpp_se, target_sparsity: 0.7
+============================================================
+[debug] base_params: 201, gate_params: 24
+[info] total_gates=288, final_target_active=86.4, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.5681, sparsity_loss=0.000036, weighted=0.000723, l0=84.7, target=86.4
+  [step 1000] loss=0.4104, sparsity_loss=0.000297, weighted=0.005933, l0=81.4, target=86.4
+  [step 1500] loss=0.4767, sparsity_loss=0.000497, weighted=0.009949, l0=80.0, target=86.4
+  [step 2000] loss=0.3986, sparsity_loss=0.000416, weighted=0.008314, l0=80.5, target=86.4
+  [step 2500] loss=0.2189, sparsity_loss=0.000219, weighted=0.004386, l0=82.1, target=86.4
+  [step 3000] loss=0.5055, sparsity_loss=0.000077, weighted=0.001532, l0=83.9, target=86.4
+  [step 3500] loss=0.5326, sparsity_loss=0.000026, weighted=0.000516, l0=84.9, target=86.4
+  [step 4000] loss=0.6695, sparsity_loss=0.000009, weighted=0.000174, l0=85.5, target=86.4
+[epoch 1] val_acc: 76.03%, active_gates: 85.4/288, actual_sparsity: 70.4%
+[RESULT] target=70%, acc=76.03%
+
+============================================================
+Method: wpp_se, target_sparsity: 0.85
+============================================================
+[debug] base_params: 201, gate_params: 24
+[info] total_gates=288, final_target_active=43.2, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.6990, sparsity_loss=0.000173, weighted=0.003467, l0=39.4, target=43.2
+  [step 1000] loss=0.6390, sparsity_loss=0.000924, weighted=0.018478, l0=34.4, target=43.2
+  [step 1500] loss=0.7013, sparsity_loss=0.001606, weighted=0.032127, l0=31.7, target=43.2
+  [step 2000] loss=0.6790, sparsity_loss=0.001574, weighted=0.031481, l0=31.8, target=43.2
+  [step 2500] loss=0.6712, sparsity_loss=0.000739, weighted=0.014789, l0=35.4, target=43.2
+  [step 3000] loss=0.6723, sparsity_loss=0.000137, weighted=0.002730, l0=39.8, target=43.2
+  [step 3500] loss=0.7080, sparsity_loss=0.000025, weighted=0.000502, l0=41.8, target=43.2
+  [step 4000] loss=0.7075, sparsity_loss=0.000004, weighted=0.000078, l0=42.6, target=43.2
+[epoch 1] val_acc: 50.92%, active_gates: 42.9/288, actual_sparsity: 85.1%
+[RESULT] target=85%, acc=50.92%
+
+[ok] wrote results/rq1/rq1_wpp_se_bert.json

@@ -1,0 +1,261 @@
+{
+  "config": {
+    "method": "random",
+    "model": "gpt2-medium",
+    "dataset": "stanfordnlp/sst2",
+    "subset": null,
+    "text_col": "sentence",
+    "label_col": "label",
+    "num_labels": 2,
+    "max_len": 128,
+    "batch_size": 16,
+    "epochs": 1,
+    "sparsities": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.85
+    ],
+    "mlp_group_size": 64,
+    "sparsity_lambda": 50.0,
+    "sparsity_schedule": "fixed",
+    "sparsity_loss_type": "quadratic",
+    "init_at_target": false,
+    "gate_nudge_strength": 0.1,
+    "use_projection": false,
+    "proj_every": 200,
+    "sens_schema": "basic_pii",
+    "sens_rank": 64,
+    "rank_ratios": [
+      0.9,
+      0.7,
+      0.5,
+      0.3
+    ],
+    "kd_temperature": 4.0,
+    "kd_alpha": 0.5,
+    "kd_epochs": 3,
+    "seed": 42,
+    "device": "cuda",
+    "log_every_steps": 500,
+    "gradient_checkpointing": false
+  },
+  "results": [
+    {
+      "target_sparsity": 0.1,
+      "actual_sparsity": 0.10001097872947327,
+      "val_acc": 83.14220183486239,
+      "mi_proxy_abs_entropy_gap": 0.01774944701298181,
+      "metrics": {
+        "accuracy": 83.14220183486239,
+        "balanced_accuracy": 82.88604024585334,
+        "f1_macro": 0.8272822939558774,
+        "f1_weighted": 0.8277729279579806,
+        "precision_macro": 0.8592290491874895,
+        "precision_weighted": 0.8574774251976397,
+        "recall_macro": 0.8288604024585333,
+        "recall_weighted": 0.8314220183486238,
+        "mcc": 0.6874189688700598,
+        "num_classes": 2,
+        "num_samples": 872,
+        "per_class_f1": [
+          0.8005427408412483,
+          0.8540218470705064
+        ],
+        "per_class_precision": [
+          0.9546925566343042,
+          0.7637655417406749
+        ],
+        "per_class_recall": [
+          0.6892523364485982,
+          0.9684684684684685
+        ],
+        "confusion_matrix": [
+          [
+            295,
+            133
+          ],
+          [
+            14,
+            430
+          ]
+        ],
+        "roc_auc": 0.9501925991411933,
+        "average_precision": 0.9516188531876606
+      }
+    },
+    {
+      "target_sparsity": 0.3,
+      "actual_sparsity": 0.30001048790241047,
+      "val_acc": 57.56880733944954,
+      "mi_proxy_abs_entropy_gap": 0.017664638073494277,
+      "metrics": {
+        "accuracy": 57.56880733944954,
+        "balanced_accuracy": 57.335606634672054,
+        "f1_macro": 0.5674974262182566,
+        "f1_weighted": 0.5685895125084217,
+        "precision_macro": 0.5785122105073444,
+        "precision_weighted": 0.5783104864278551,
+        "recall_macro": 0.5733560663467205,
+        "recall_weighted": 0.5756880733944953,
+        "mcc": 0.15178072239918272,
+        "num_classes": 2,
+        "num_samples": 872,
+        "per_class_f1": [
+          0.5079787234042553,
+          0.627016129032258
+        ],
+        "per_class_precision": [
+          0.5895061728395061,
+          0.5675182481751825
+        ],
+        "per_class_recall": [
+          0.4462616822429907,
+          0.7004504504504504
+        ],
+        "confusion_matrix": [
+          [
+            191,
+            237
+          ],
+          [
+            133,
+            311
+          ]
+        ],
+        "roc_auc": 0.5956996716342513,
+        "average_precision": 0.5832234494954299
+      }
+    },
+    {
+      "target_sparsity": 0.5,
+      "actual_sparsity": 0.49998113418737994,
+      "val_acc": 49.08256880733945,
+      "mi_proxy_abs_entropy_gap": 0.004765466791466028,
+      "metrics": {
+        "accuracy": 49.08256880733945,
+        "balanced_accuracy": 50.0,
+        "f1_macro": 0.3292307692307692,
+        "f1_weighted": 0.3231898376852505,
+        "precision_macro": 0.24541284403669725,
+        "precision_weighted": 0.24090985607272114,
+        "recall_macro": 0.5,
+        "recall_weighted": 0.4908256880733945,
+        "mcc": 0.0,
+        "num_classes": 2,
+        "num_samples": 872,
+        "per_class_f1": [
+          0.6584615384615384,
+          0.0
+        ],
+        "per_class_precision": [
+          0.4908256880733945,
+          0.0
+        ],
+        "per_class_recall": [
+          1.0,
+          0.0
+        ],
+        "confusion_matrix": [
+          [
+            428,
+            0
+          ],
+          [
+            444,
+            0
+          ]
+        ],
+        "roc_auc": 0.5388802938452476,
+        "average_precision": 0.5475762155327427
+      }
+    },
+    {
+      "target_sparsity": 0.7,
+      "actual_sparsity": 0.7000010267876485,
+      "val_acc": 49.08256880733945,
+      "mi_proxy_abs_entropy_gap": 0.011824108322523647,
+      "metrics": {
+        "accuracy": 49.08256880733945,
+        "balanced_accuracy": 50.0,
+        "f1_macro": 0.3292307692307692,
+        "f1_weighted": 0.3231898376852505,
+        "precision_macro": 0.24541284403669725,
+        "precision_weighted": 0.24090985607272114,
+        "recall_macro": 0.5,
+        "recall_weighted": 0.4908256880733945,
+        "mcc": 0.0,
+        "num_classes": 2,
+        "num_samples": 872,
+        "per_class_f1": [
+          0.6584615384615384,
+          0.0
+        ],
+        "per_class_precision": [
+          0.4908256880733945,
+          0.0
+        ],
+        "per_class_recall": [
+          1.0,
+          0.0
+        ],
+        "confusion_matrix": [
+          [
+            428,
+            0
+          ],
+          [
+            444,
+            0
+          ]
+        ],
+        "roc_auc": 0.4956665193230619,
+        "average_precision": 0.48861165146899815
+      }
+    },
+    {
+      "target_sparsity": 0.85,
+      "actual_sparsity": 0.8499997743323849,
+      "val_acc": 50.91743119266055,
+      "mi_proxy_abs_entropy_gap": 0.0009801287858024477,
+      "metrics": {
+        "accuracy": 50.91743119266055,
+        "balanced_accuracy": 50.0,
+        "f1_macro": 0.33738601823708203,
+        "f1_weighted": 0.3435765873790468,
+        "precision_macro": 0.2545871559633027,
+        "precision_weighted": 0.2592584799259321,
+        "recall_macro": 0.5,
+        "recall_weighted": 0.5091743119266054,
+        "mcc": 0.0,
+        "num_classes": 2,
+        "num_samples": 872,
+        "per_class_f1": [
+          0.0,
+          0.6747720364741641
+        ],
+        "per_class_precision": [
+          0.0,
+          0.5091743119266054
+        ],
+        "per_class_recall": [
+          0.0,
+          1.0
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            428
+          ],
+          [
+            0,
+            444
+          ]
+        ],
+        "roc_auc": 0.5026232424012806,
+        "average_precision": 0.5246650639404504
+      }
+    }
+  ]
+}

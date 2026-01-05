@@ -1,0 +1,37 @@
+
+============================================================
+Method: random, target_sparsity: 0.1
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[RESULT] target=10%, acc=84.06%
+
+============================================================
+Method: random, target_sparsity: 0.3
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[RESULT] target=30%, acc=50.92%
+
+============================================================
+Method: random, target_sparsity: 0.5
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[RESULT] target=50%, acc=50.80%
+
+============================================================
+Method: random, target_sparsity: 0.7
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[RESULT] target=70%, acc=50.92%
+
+============================================================
+Method: random, target_sparsity: 0.85
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[RESULT] target=85%, acc=49.08%
+
+[ok] wrote rq1_random_pythia.json

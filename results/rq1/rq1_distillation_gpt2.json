@@ -1,0 +1,94 @@
+{
+  "config": {
+    "method": "distillation",
+    "model": "gpt2-medium",
+    "dataset": "stanfordnlp/sst2",
+    "subset": null,
+    "text_col": "sentence",
+    "label_col": "label",
+    "num_labels": 2,
+    "max_len": 128,
+    "batch_size": 16,
+    "epochs": 1,
+    "sparsities": [
+      0.3,
+      0.5,
+      0.7,
+      0.85
+    ],
+    "mlp_group_size": 64,
+    "sparsity_lambda": 50.0,
+    "sparsity_schedule": "fixed",
+    "sparsity_loss_type": "quadratic",
+    "init_at_target": false,
+    "gate_nudge_strength": 0.1,
+    "use_projection": false,
+    "proj_every": 200,
+    "sens_schema": "basic_pii",
+    "sens_rank": 64,
+    "rank_ratios": [
+      0.9,
+      0.7,
+      0.5,
+      0.3
+    ],
+    "kd_temperature": 4.0,
+    "kd_alpha": 0.5,
+    "kd_epochs": 3,
+    "seed": 42,
+    "device": "cuda",
+    "log_every_steps": 500,
+    "gradient_checkpointing": false
+  },
+  "results": [
+    {
+      "method": "distillation",
+      "val_acc": 80.96330275229357,
+      "mi_proxy_abs_entropy_gap": 0.0019202913424509749,
+      "metrics": {
+        "accuracy": 80.96330275229357,
+        "balanced_accuracy": 80.86848530773764,
+        "f1_macro": 0.808787086206441,
+        "f1_weighted": 0.8090204493282327,
+        "precision_macro": 0.8126932343973219,
+        "precision_weighted": 0.8122036012974201,
+        "recall_macro": 0.8086848530773765,
+        "recall_weighted": 0.8096330275229358,
+        "mcc": 0.6213651587214299,
+        "num_classes": 2,
+        "num_samples": 872,
+        "per_class_f1": [
+          0.796068796068796,
+          0.821505376344086
+        ],
+        "per_class_precision": [
+          0.8393782383419689,
+          0.7860082304526749
+        ],
+        "per_class_recall": [
+          0.7570093457943925,
+          0.8603603603603603
+        ],
+        "confusion_matrix": [
+          [
+            324,
+            104
+          ],
+          [
+            62,
+            382
+          ]
+        ],
+        "roc_auc": 0.889587016923462,
+        "average_precision": 0.8873798812102024
+      },
+      "teacher_accuracy": 91.28440366972477,
+      "compression_ratio": 0.574002406863891,
+      "equivalent_sparsity": 0.42599759313610897,
+      "train_stats": {
+        "best_val_acc": 80.96330275229357,
+        "total_steps": 12630
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+Map:   0%|          | 0/67349 [00:00<?, ? examples/s]Map:   4%|▍         | 3000/67349 [00:00<00:03, 19200.23 examples/s]Map:   9%|▉         | 6000/67349 [00:00<00:03, 18757.45 examples/s]Map:  15%|█▍        | 10000/67349 [00:00<00:02, 21556.90 examples/s]Map:  21%|██        | 14000/67349 [00:00<00:02, 19981.42 examples/s]Map:  27%|██▋       | 18000/67349 [00:00<00:02, 21703.61 examples/s]Map:  33%|███▎      | 22000/67349 [00:01<00:02, 22628.69 examples/s]Map:  39%|███▊      | 26000/67349 [00:01<00:01, 23336.14 examples/s]Map:  45%|████▍     | 30000/67349 [00:01<00:01, 23761.94 examples/s]Map:  50%|█████     | 34000/67349 [00:01<00:01, 24204.76 examples/s]Map:  56%|█████▋    | 38000/67349 [00:01<00:01, 24414.89 examples/s]Map:  62%|██████▏   | 42000/67349 [00:01<00:01, 24420.44 examples/s]Map:  68%|██████▊   | 46000/67349 [00:01<00:00, 24527.84 examples/s]Map:  74%|███████▍  | 50000/67349 [00:02<00:00, 24643.75 examples/s]Map:  80%|████████  | 54000/67349 [00:02<00:00, 24532.45 examples/s]Map:  86%|████████▌ | 58000/67349 [00:02<00:00, 22358.53 examples/s]Map:  92%|█████████▏| 62000/67349 [00:02<00:00, 22678.57 examples/s]Map:  98%|█████████▊| 66000/67349 [00:02<00:00, 23194.70 examples/s]Map: 100%|██████████| 67349/67349 [00:02<00:00, 22886.66 examples/s]
+Map:   0%|          | 0/872 [00:00<?, ? examples/s]Map: 100%|██████████| 872/872 [00:00<00:00, 19930.10 examples/s]
+
+============================================================
+Method: wpp_se, target_sparsity: 0.1
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 292, gate_params: 48
+[info] total_gates=768, final_target_active=691.2, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.2156, sparsity_loss=0.001667, weighted=0.033337, l0=722.6, target=691.2
+  [step 1000] loss=0.2018, sparsity_loss=0.001418, weighted=0.028359, l0=720.1, target=691.2
+  [step 1500] loss=0.2611, sparsity_loss=0.000705, weighted=0.014092, l0=711.6, target=691.2
+  [step 2000] loss=0.2263, sparsity_loss=0.000149, weighted=0.002988, l0=700.6, target=691.2
+  [step 2500] loss=0.3832, sparsity_loss=0.000023, weighted=0.000469, l0=694.9, target=691.2
+  [step 3000] loss=0.1005, sparsity_loss=0.000004, weighted=0.000086, l0=692.8, target=691.2
+  [step 3500] loss=0.3378, sparsity_loss=0.000001, weighted=0.000016, l0=691.9, target=691.2
+  [step 4000] loss=0.0792, sparsity_loss=0.000000, weighted=0.000002, l0=691.0, target=691.2
+[epoch 1] val_acc: 85.32%, active_gates: 691.4/768, actual_sparsity: 10.0%
+[RESULT] target=10%, acc=85.32%
+
+============================================================
+Method: wpp_se, target_sparsity: 0.3
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 292, gate_params: 48
+[info] total_gates=768, final_target_active=537.6, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.8668, sparsity_loss=0.000415, weighted=0.008303, l0=553.2, target=537.6
+  [step 1000] loss=0.5922, sparsity_loss=0.000124, weighted=0.002475, l0=546.1, target=537.6
+  [step 1500] loss=0.0622, sparsity_loss=0.000032, weighted=0.000649, l0=542.0, target=537.6
+  [step 2000] loss=0.0436, sparsity_loss=0.000008, weighted=0.000153, l0=539.7, target=537.6
+  [step 2500] loss=0.1304, sparsity_loss=0.000002, weighted=0.000040, l0=538.7, target=537.6
+  [step 3000] loss=0.8542, sparsity_loss=0.000000, weighted=0.000005, l0=538.0, target=537.6
+  [step 3500] loss=0.4018, sparsity_loss=0.000000, weighted=0.000002, l0=537.4, target=537.6
+  [step 4000] loss=0.0199, sparsity_loss=0.000002, weighted=0.000034, l0=536.6, target=537.6
+[epoch 1] val_acc: 86.58%, active_gates: 534.6/768, actual_sparsity: 30.4%
+[RESULT] target=30%, acc=86.58%
+
+============================================================
+Method: wpp_se, target_sparsity: 0.5
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 292, gate_params: 48
+[info] total_gates=768, final_target_active=384.0, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.2704, sparsity_loss=0.000021, weighted=0.000419, l0=387.5, target=384.0
+  [step 1000] loss=0.5557, sparsity_loss=0.000003, weighted=0.000051, l0=382.8, target=384.0
+  [step 1500] loss=0.1238, sparsity_loss=0.000008, weighted=0.000165, l0=381.8, target=384.0
+  [step 2000] loss=0.0143, sparsity_loss=0.000011, weighted=0.000224, l0=381.4, target=384.0
+  [step 2500] loss=0.0430, sparsity_loss=0.000008, weighted=0.000164, l0=381.8, target=384.0
+  [step 3000] loss=0.0173, sparsity_loss=0.000022, weighted=0.000438, l0=380.4, target=384.0
+  [step 3500] loss=0.2181, sparsity_loss=0.000024, weighted=0.000477, l0=380.3, target=384.0
+  [step 4000] loss=0.5917, sparsity_loss=0.000032, weighted=0.000641, l0=379.7, target=384.0
+[epoch 1] val_acc: 87.73%, active_gates: 378.8/768, actual_sparsity: 50.7%
+[RESULT] target=50%, acc=87.73%
+
+============================================================
+Method: wpp_se, target_sparsity: 0.7
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 292, gate_params: 48
+[info] total_gates=768, final_target_active=230.4, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.5168, sparsity_loss=0.000338, weighted=0.006752, l0=216.3, target=230.4
+  [step 1000] loss=0.3248, sparsity_loss=0.001048, weighted=0.020964, l0=205.5, target=230.4
+  [step 1500] loss=0.4845, sparsity_loss=0.001518, weighted=0.030354, l0=200.5, target=230.4
+  [step 2000] loss=0.2681, sparsity_loss=0.001336, weighted=0.026711, l0=202.3, target=230.4
+  [step 2500] loss=0.0790, sparsity_loss=0.000828, weighted=0.016559, l0=208.3, target=230.4
+  [step 3000] loss=0.3479, sparsity_loss=0.000444, weighted=0.008875, l0=214.2, target=230.4
+  [step 3500] loss=0.6307, sparsity_loss=0.000600, weighted=0.012002, l0=211.6, target=230.4
+  [step 4000] loss=0.5615, sparsity_loss=0.000590, weighted=0.011809, l0=211.7, target=230.4
+[epoch 1] val_acc: 82.34%, active_gates: 214.8/768, actual_sparsity: 72.0%
+[RESULT] target=70%, acc=82.34%
+
+============================================================
+Method: wpp_se, target_sparsity: 0.85
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 292, gate_params: 48
+[info] total_gates=768, final_target_active=115.2, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.2549, sparsity_loss=0.000221, weighted=0.004427, l0=103.8, target=115.2
+  [step 1000] loss=0.7748, sparsity_loss=0.001278, weighted=0.025566, l0=87.7, target=115.2
+  [step 1500] loss=0.2754, sparsity_loss=0.002925, weighted=0.058493, l0=73.7, target=115.2
+  [step 2000] loss=0.2339, sparsity_loss=0.004491, weighted=0.089816, l0=63.7, target=115.2
+  [step 2500] loss=0.1397, sparsity_loss=0.005787, weighted=0.115746, l0=56.8, target=115.2
+  [step 3000] loss=0.1700, sparsity_loss=0.005639, weighted=0.112784, l0=57.5, target=115.2
+  [step 3500] loss=0.3474, sparsity_loss=0.004504, weighted=0.090085, l0=63.7, target=115.2
+  [step 4000] loss=0.2732, sparsity_loss=0.002777, weighted=0.055534, l0=74.7, target=115.2
+[epoch 1] val_acc: 81.88%, active_gates: 79.7/768, actual_sparsity: 89.6%
+[RESULT] target=85%, acc=81.88%
+
+[ok] wrote rq1_wpp_se_pythia.json

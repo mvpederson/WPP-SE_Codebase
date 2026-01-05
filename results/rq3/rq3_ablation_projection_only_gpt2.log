@@ -1,0 +1,19 @@
+[info] Device: cuda
+[info] Model: gpt2-medium
+[info] Method: ablation_projection_only
+
+============================================================
+Running method: ablation_projection_only
+============================================================
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+
+============================================================
+SUMMARY
+============================================================
+Method:              ablation_projection_only
+Val NLL:             3.2141
+Canary exposure NLL: 6.7407 (lower = more memorized)
+Canary rank exposure:6.02 (higher = more memorized)
+Actual sparsity:     0.0%
+
+[ok] wrote rq3_ablation_projection_only_gpt2.json

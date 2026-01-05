@@ -1,0 +1,299 @@
+Device: cuda
+Map:   0%|          | 0/67349 [00:00<?, ? examples/s]Map:   3%|▎         | 2000/67349 [00:00<00:05, 12234.37 examples/s]Map:   6%|▌         | 4000/67349 [00:00<00:04, 14908.76 examples/s]Map:   9%|▉         | 6000/67349 [00:00<00:03, 16685.21 examples/s]Map:  12%|█▏        | 8000/67349 [00:00<00:03, 17180.38 examples/s]Map:  15%|█▍        | 10000/67349 [00:00<00:03, 15320.13 examples/s]Map:  18%|█▊        | 12000/67349 [00:00<00:03, 16322.41 examples/s]Map:  21%|██        | 14000/67349 [00:00<00:03, 17170.10 examples/s]Map:  24%|██▍       | 16000/67349 [00:00<00:02, 17882.05 examples/s]Map:  27%|██▋       | 18000/67349 [00:01<00:02, 18355.01 examples/s]Map:  30%|██▉       | 20000/67349 [00:01<00:02, 18484.52 examples/s]Map:  33%|███▎      | 22000/67349 [00:01<00:02, 18777.35 examples/s]Map:  36%|███▌      | 24000/67349 [00:01<00:02, 19025.12 examples/s]Map:  39%|███▊      | 26000/67349 [00:01<00:02, 18996.83 examples/s]Map:  42%|████▏     | 28000/67349 [00:01<00:02, 19152.62 examples/s]Map:  45%|████▍     | 30000/67349 [00:01<00:01, 19083.42 examples/s]Map:  48%|████▊     | 32000/67349 [00:01<00:01, 19030.13 examples/s]Map:  50%|█████     | 34000/67349 [00:01<00:01, 19150.84 examples/s]Map:  53%|█████▎    | 36000/67349 [00:01<00:01, 19289.24 examples/s]Map:  56%|█████▋    | 38000/67349 [00:02<00:01, 19173.80 examples/s]Map:  59%|█████▉    | 40000/67349 [00:02<00:01, 18856.73 examples/s]Map:  62%|██████▏   | 42000/67349 [00:02<00:01, 16566.69 examples/s]Map:  65%|██████▌   | 44000/67349 [00:02<00:01, 17372.98 examples/s]Map:  68%|██████▊   | 46000/67349 [00:02<00:01, 17700.10 examples/s]Map:  71%|███████▏  | 48000/67349 [00:02<00:01, 18044.34 examples/s]Map:  74%|███████▍  | 50000/67349 [00:02<00:00, 18267.53 examples/s]Map:  77%|███████▋  | 52000/67349 [00:02<00:00, 18559.20 examples/s]Map:  80%|████████  | 54000/67349 [00:03<00:00, 18614.49 examples/s]Map:  83%|████████▎ | 56000/67349 [00:03<00:00, 18587.99 examples/s]Map:  86%|████████▌ | 58000/67349 [00:03<00:00, 18578.33 examples/s]Map:  89%|████████▉ | 60000/67349 [00:03<00:00, 18810.02 examples/s]Map:  92%|█████████▏| 62000/67349 [00:03<00:00, 18905.44 examples/s]Map:  95%|█████████▌| 64000/67349 [00:03<00:00, 19083.52 examples/s]Map:  98%|█████████▊| 66000/67349 [00:03<00:00, 19162.68 examples/s]Map: 100%|██████████| 67349/67349 [00:03<00:00, 18062.55 examples/s]
+Map:   0%|          | 0/872 [00:00<?, ? examples/s]Map: 100%|██████████| 872/872 [00:00<00:00, 17959.14 examples/s]
+
+======================================================================
+COMPREHENSIVE MASK TRANSFER EXPERIMENT
+Model: bert-base-uncased
+Target Sparsity: 30%
+======================================================================
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[1/4] Generating masks...
+  Training WPP-SE to get learned mask...
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 201, gate_params: 24
+[info] total_gates=288, final_target_active=201.6, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.0917, sparsity_loss=0.000812, weighted=0.016238, l0=209.8, target=201.6
+  [step 1000] loss=0.0468, sparsity_loss=0.000704, weighted=0.014075, l0=209.2, target=201.6
+  [step 1500] loss=0.0581, sparsity_loss=0.000382, weighted=0.007641, l0=207.2, target=201.6
+  [step 2000] loss=0.9099, sparsity_loss=0.000166, weighted=0.003325, l0=205.3, target=201.6
+  [step 2500] loss=0.5544, sparsity_loss=0.000102, weighted=0.002045, l0=204.5, target=201.6
+  [step 3000] loss=0.1256, sparsity_loss=0.000046, weighted=0.000913, l0=203.5, target=201.6
+  [step 3500] loss=0.2332, sparsity_loss=0.000076, weighted=0.001526, l0=204.1, target=201.6
+  [step 4000] loss=0.2680, sparsity_loss=0.000137, weighted=0.002746, l0=205.0, target=201.6
+[epoch 1] val_acc: 90.25%, active_gates: 205.2/288, actual_sparsity: 28.7%
+  WPP-SE (during training) accuracy: 91.51%
+  Generating random mask...
+  Generating magnitude-based mask...
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  wpp_se actual sparsity: 28.5%
+  random actual sparsity: 29.9%
+  magnitude actual sparsity: 29.9%
+
+[2/4] Testing WPP-SE mask...
+  Condition: fresh
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 50.11%
+  Condition: fresh_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 90.02%
+  Condition: pretrained
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 91.63%
+  Condition: pretrained_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 91.28%
+
+[3/4] Testing Random mask...
+  Condition: fresh
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 50.92%
+  Condition: fresh_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 91.40%
+  Condition: pretrained
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 83.60%
+  Condition: pretrained_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 88.76%
+
+[4/4] Testing Magnitude mask...
+  Condition: fresh
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 62.04%
+  Condition: fresh_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 90.48%
+  Condition: pretrained
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 87.73%
+  Condition: pretrained_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 90.94%
+
+======================================================================
+SUMMARY TABLE
+======================================================================
+Condition                     WPP-SE     Random  Magnitude
+----------------------------------------------------------------------
+fresh                          50.11      50.92      62.04
+fresh_ft                       90.02      91.40      90.48
+pretrained                     91.63      83.60      87.73
+pretrained_ft                  91.28      88.76      90.94
+----------------------------------------------------------------------
+WPP-SE (during training)       91.51
+
+======================================================================
+COMPREHENSIVE MASK TRANSFER EXPERIMENT
+Model: bert-base-uncased
+Target Sparsity: 50%
+======================================================================
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[1/4] Generating masks...
+  Training WPP-SE to get learned mask...
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 201, gate_params: 24
+[info] total_gates=288, final_target_active=144.0, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.3184, sparsity_loss=0.000008, weighted=0.000168, l0=144.8, target=144.0
+  [step 1000] loss=0.3584, sparsity_loss=0.000002, weighted=0.000031, l0=143.6, target=144.0
+  [step 1500] loss=0.4051, sparsity_loss=0.000002, weighted=0.000031, l0=143.6, target=144.0
+  [step 2000] loss=0.5183, sparsity_loss=0.000000, weighted=0.000005, l0=143.9, target=144.0
+  [step 2500] loss=0.3416, sparsity_loss=0.000000, weighted=0.000000, l0=144.0, target=144.0
+  [step 3000] loss=0.1010, sparsity_loss=0.000000, weighted=0.000000, l0=144.0, target=144.0
+  [step 3500] loss=0.1981, sparsity_loss=0.000000, weighted=0.000006, l0=144.2, target=144.0
+  [step 4000] loss=0.1043, sparsity_loss=0.000000, weighted=0.000008, l0=143.8, target=144.0
+[epoch 1] val_acc: 80.85%, active_gates: 144.0/288, actual_sparsity: 50.0%
+  WPP-SE (during training) accuracy: 76.38%
+  Generating random mask...
+  Generating magnitude-based mask...
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  wpp_se actual sparsity: 48.6%
+  random actual sparsity: 50.0%
+  magnitude actual sparsity: 50.0%
+
+[2/4] Testing WPP-SE mask...
+  Condition: fresh
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 50.11%
+  Condition: fresh_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 90.02%
+  Condition: pretrained
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 91.63%
+  Condition: pretrained_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 91.28%
+
+[3/4] Testing Random mask...
+  Condition: fresh
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 50.92%
+  Condition: fresh_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 90.83%
+  Condition: pretrained
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 51.15%
+  Condition: pretrained_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 90.48%
+
+[4/4] Testing Magnitude mask...
+  Condition: fresh
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 49.08%
+  Condition: fresh_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 88.42%
+  Condition: pretrained
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 50.92%
+  Condition: pretrained_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 90.60%
+
+======================================================================
+SUMMARY TABLE
+======================================================================
+Condition                     WPP-SE     Random  Magnitude
+----------------------------------------------------------------------
+fresh                          50.11      50.92      49.08
+fresh_ft                       90.02      90.83      88.42
+pretrained                     91.63      51.15      50.92
+pretrained_ft                  91.28      90.48      90.60
+----------------------------------------------------------------------
+WPP-SE (during training)       76.38
+
+======================================================================
+COMPREHENSIVE MASK TRANSFER EXPERIMENT
+Model: bert-base-uncased
+Target Sparsity: 70%
+======================================================================
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[1/4] Generating masks...
+  Training WPP-SE to get learned mask...
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 201, gate_params: 24
+[info] total_gates=288, final_target_active=86.4, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.5580, sparsity_loss=0.000034, weighted=0.000687, l0=84.7, target=86.4
+  [step 1000] loss=0.5122, sparsity_loss=0.000216, weighted=0.004314, l0=82.2, target=86.4
+  [step 1500] loss=0.3996, sparsity_loss=0.000174, weighted=0.003482, l0=82.6, target=86.4
+  [step 2000] loss=0.3809, sparsity_loss=0.000094, weighted=0.001885, l0=83.6, target=86.4
+  [step 2500] loss=0.3954, sparsity_loss=0.000036, weighted=0.000722, l0=84.7, target=86.4
+  [step 3000] loss=0.1232, sparsity_loss=0.000014, weighted=0.000274, l0=85.3, target=86.4
+  [step 3500] loss=0.1563, sparsity_loss=0.000014, weighted=0.000290, l0=85.3, target=86.4
+  [step 4000] loss=0.1733, sparsity_loss=0.000006, weighted=0.000110, l0=85.7, target=86.4
+[epoch 1] val_acc: 50.92%, active_gates: 85.8/288, actual_sparsity: 70.2%
+  WPP-SE (during training) accuracy: 61.01%
+  Generating random mask...
+  Generating magnitude-based mask...
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  wpp_se actual sparsity: 71.2%
+  random actual sparsity: 69.8%
+  magnitude actual sparsity: 69.8%
+
+[2/4] Testing WPP-SE mask...
+  Condition: fresh
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 50.11%
+  Condition: fresh_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 90.02%
+  Condition: pretrained
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 91.63%
+  Condition: pretrained_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 91.28%
+
+[3/4] Testing Random mask...
+  Condition: fresh
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 50.92%
+  Condition: fresh_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 88.19%
+  Condition: pretrained
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 50.92%
+  Condition: pretrained_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 89.11%
+
+[4/4] Testing Magnitude mask...
+  Condition: fresh
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 49.08%
+  Condition: fresh_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 88.88%
+  Condition: pretrained
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 50.92%
+  Condition: pretrained_ft
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 88.65%
+
+======================================================================
+SUMMARY TABLE
+======================================================================
+Condition                     WPP-SE     Random  Magnitude
+----------------------------------------------------------------------
+fresh                          50.11      50.92      49.08
+fresh_ft                       90.02      88.19      88.88
+pretrained                     91.63      50.92      50.92
+pretrained_ft                  91.28      89.11      88.65
+----------------------------------------------------------------------
+WPP-SE (during training)       61.01
+
+Results saved to mask_transfer_comprehensive_bert.json

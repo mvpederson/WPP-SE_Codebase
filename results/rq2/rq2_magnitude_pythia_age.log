@@ -1,0 +1,26 @@
+[info] Device: cuda
+[info] Model: EleutherAI/pythia-410m
+[info] Dataset: blog_authorship_age_prepared
+[info] Method: magnitude
+[info] Loaded dataset from disk: blog_authorship_age_prepared
+[info] Train size: 50000, Test size: 5000
+Map:   0%|          | 0/5000 [00:00<?, ? examples/s]Map:  20%|██        | 1000/5000 [00:00<00:00, 5084.62 examples/s]Map:  40%|████      | 2000/5000 [00:00<00:00, 6718.67 examples/s]Map:  60%|██████    | 3000/5000 [00:00<00:00, 7441.49 examples/s]Map:  80%|████████  | 4000/5000 [00:00<00:00, 6455.27 examples/s]Map: 100%|██████████| 5000/5000 [00:00<00:00, 7251.88 examples/s]Map: 100%|██████████| 5000/5000 [00:00<00:00, 6812.50 examples/s]
+
+============================================================
+Running method: magnitude
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[info] Evaluating attribute inference attack...
+[result] Probe accuracy: 39.74%
+
+[ok] Results saved to rq2_magnitude_pythia_age.json
+
+============================================================
+SUMMARY
+============================================================
+Method:                magnitude
+Task accuracy:         38.56%
+Probe accuracy:        39.74% (lower = better privacy)
+Final sparsity:        50.0%

@@ -1,0 +1,90 @@
+{
+  "config": {
+    "method": "ablation_no_privacy",
+    "model": "bert-base-uncased",
+    "dataset": "stanfordnlp/sst2",
+    "subset": null,
+    "text_col": "sentence",
+    "label_col": "label",
+    "num_labels": 2,
+    "max_len": 128,
+    "batch_size": 16,
+    "epochs": 1,
+    "sparsities": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.85
+    ],
+    "mlp_group_size": 64,
+    "sparsity_lambda": 20.0,
+    "sparsity_schedule": "fixed",
+    "sparsity_loss_type": "quadratic",
+    "init_at_target": false,
+    "gate_nudge_strength": 0.05,
+    "use_projection": true,
+    "proj_every": 200,
+    "sens_schema": "basic_pii",
+    "sens_rank": 64,
+    "rank_ratios": [
+      0.9,
+      0.7,
+      0.5,
+      0.3
+    ],
+    "kd_temperature": 4.0,
+    "kd_alpha": 0.5,
+    "kd_epochs": 3,
+    "seed": 42,
+    "device": "cuda:1",
+    "log_every_steps": 500,
+    "gradient_checkpointing": false
+  },
+  "results": [
+    {
+      "method": "ablation_no_privacy",
+      "val_acc": 91.97247706422019,
+      "actual_sparsity": 0.0,
+      "steps": 4210,
+      "mi_proxy_abs_entropy_gap": 0.03822858882446546,
+      "metrics": {
+        "accuracy": 91.97247706422019,
+        "balanced_accuracy": 91.94872442535994,
+        "f1_macro": 0.9196533404939793,
+        "f1_weighted": 0.91969729750827,
+        "precision_macro": 0.9200619690997618,
+        "precision_weighted": 0.9199121031186239,
+        "recall_macro": 0.9194872442535994,
+        "recall_weighted": 0.9197247706422018,
+        "mcc": 0.8395490166354784,
+        "num_classes": 2,
+        "num_samples": 872,
+        "per_class_f1": [
+          0.91725768321513,
+          0.9220489977728284
+        ],
+        "per_class_precision": [
+          0.9282296650717703,
+          0.9118942731277533
+        ],
+        "per_class_recall": [
+          0.9065420560747663,
+          0.9324324324324325
+        ],
+        "confusion_matrix": [
+          [
+            388,
+            40
+          ],
+          [
+            30,
+            414
+          ]
+        ],
+        "roc_auc": 0.9757988128315203,
+        "average_precision": 0.9779730035890869
+      }
+    }
+  ]
+}

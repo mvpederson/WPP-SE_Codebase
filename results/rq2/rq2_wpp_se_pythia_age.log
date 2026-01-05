@@ -1,0 +1,40 @@
+[info] Device: cuda
+[info] Model: EleutherAI/pythia-410m
+[info] Dataset: blog_authorship_age_prepared
+[info] Method: wpp_se
+[info] Loaded dataset from disk: blog_authorship_age_prepared
+[info] Train size: 50000, Test size: 5000
+Map:   0%|          | 0/50000 [00:00<?, ? examples/s]Map:   2%|▏         | 1000/50000 [00:00<00:07, 6684.11 examples/s]Map:   6%|▌         | 3000/50000 [00:00<00:05, 9127.66 examples/s]Map:   8%|▊         | 4000/50000 [00:00<00:05, 8684.27 examples/s]Map:  12%|█▏        | 6000/50000 [00:00<00:04, 9493.85 examples/s]Map:  16%|█▌        | 8000/50000 [00:00<00:04, 10187.58 examples/s]Map:  20%|██        | 10000/50000 [00:01<00:03, 10527.37 examples/s]Map:  24%|██▍       | 12000/50000 [00:01<00:03, 10156.41 examples/s]Map:  28%|██▊       | 14000/50000 [00:01<00:03, 9898.54 examples/s] Map:  30%|███       | 15000/50000 [00:01<00:03, 9196.98 examples/s]Map:  34%|███▍      | 17000/50000 [00:01<00:03, 9724.79 examples/s]Map:  38%|███▊      | 19000/50000 [00:01<00:03, 9554.71 examples/s]Map:  40%|████      | 20000/50000 [00:02<00:03, 9598.48 examples/s]Map:  42%|████▏     | 21000/50000 [00:02<00:02, 9676.07 examples/s]Map:  46%|████▌     | 23000/50000 [00:02<00:02, 9941.69 examples/s]Map:  50%|█████     | 25000/50000 [00:02<00:02, 10389.75 examples/s]Map:  54%|█████▍    | 27000/50000 [00:02<00:02, 10124.57 examples/s]Map:  58%|█████▊    | 29000/50000 [00:02<00:02, 10066.13 examples/s]Map:  62%|██████▏   | 31000/50000 [00:03<00:01, 10000.17 examples/s]Map:  66%|██████▌   | 33000/50000 [00:03<00:01, 9927.24 examples/s] Map:  70%|███████   | 35000/50000 [00:03<00:01, 10243.98 examples/s]Map:  74%|███████▍  | 37000/50000 [00:03<00:01, 10412.73 examples/s]Map:  78%|███████▊  | 39000/50000 [00:03<00:01, 10437.27 examples/s]Map:  82%|████████▏ | 41000/50000 [00:04<00:00, 10497.40 examples/s]Map:  86%|████████▌ | 43000/50000 [00:04<00:00, 10142.26 examples/s]Map:  90%|█████████ | 45000/50000 [00:04<00:00, 9684.90 examples/s] Map:  94%|█████████▍| 47000/50000 [00:04<00:00, 9997.77 examples/s]Map:  98%|█████████▊| 49000/50000 [00:04<00:00, 10268.36 examples/s]Map: 100%|██████████| 50000/50000 [00:05<00:00, 9877.88 examples/s] 
+Map:   0%|          | 0/5000 [00:00<?, ? examples/s]Map:  20%|██        | 1000/5000 [00:00<00:00, 9974.94 examples/s]Map:  60%|██████    | 3000/5000 [00:00<00:00, 10472.30 examples/s]Map: 100%|██████████| 5000/5000 [00:00<00:00, 9483.22 examples/s] Map: 100%|██████████| 5000/5000 [00:00<00:00, 9456.54 examples/s]
+
+============================================================
+Running method: wpp_se
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[info] Building sensitive basis for projection...
+[info] Sensitive token IDs: 18
+[info] Sensitive basis shape: torch.Size([1024, 18])
+[debug] base_params: 292, gate_params: 48
+[info] total_gates=768, final_target_active=384.0, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=2.3260, sparsity_loss=0.000001, weighted=0.000022, l0=384.8, target=384.0
+  [step 1000] loss=1.8225, sparsity_loss=0.000007, weighted=0.000148, l0=381.9, target=384.0
+  [step 1500] loss=2.0613, sparsity_loss=0.000004, weighted=0.000082, l0=382.4, target=384.0
+  [step 2000] loss=1.8972, sparsity_loss=0.000004, weighted=0.000073, l0=382.5, target=384.0
+  [step 2500] loss=2.6674, sparsity_loss=0.000003, weighted=0.000056, l0=382.7, target=384.0
+  [step 3000] loss=1.9727, sparsity_loss=0.000003, weighted=0.000061, l0=382.7, target=384.0
+[epoch 1] val_acc: 39.86%, active_gates: 383.4/768, actual_sparsity: 50.1%
+
+[info] Evaluating attribute inference attack...
+[result] Probe accuracy: 60.98%
+
+[ok] Results saved to rq2_wpp_se_pythia_age.json
+
+============================================================
+SUMMARY
+============================================================
+Method:                wpp_se
+Task accuracy:         39.86%
+Probe accuracy:        60.98% (lower = better privacy)
+Final sparsity:        54.6%
+Active gates:          349/768

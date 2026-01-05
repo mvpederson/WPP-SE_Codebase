@@ -1,0 +1,63 @@
+Using device: cuda
+Loading SST-2 dataset...
+Map:   0%|          | 0/67349 [00:00<?, ? examples/s]Map:   4%|▍         | 3000/67349 [00:00<00:03, 18051.07 examples/s]Map:   9%|▉         | 6000/67349 [00:00<00:03, 16910.22 examples/s]Map:  15%|█▍        | 10000/67349 [00:00<00:02, 20279.92 examples/s]Map:  21%|██        | 14000/67349 [00:00<00:02, 21686.20 examples/s]Map:  27%|██▋       | 18000/67349 [00:00<00:02, 22771.02 examples/s]Map:  33%|███▎      | 22000/67349 [00:01<00:01, 23322.83 examples/s]Map:  39%|███▊      | 26000/67349 [00:01<00:01, 24033.98 examples/s]Map:  45%|████▍     | 30000/67349 [00:01<00:01, 24586.67 examples/s]Map:  50%|█████     | 34000/67349 [00:01<00:01, 24897.13 examples/s]Map:  56%|█████▋    | 38000/67349 [00:01<00:01, 25105.13 examples/s]Map:  62%|██████▏   | 42000/67349 [00:01<00:01, 24966.94 examples/s]Map:  68%|██████▊   | 46000/67349 [00:01<00:00, 25210.81 examples/s]Map:  74%|███████▍  | 50000/67349 [00:02<00:00, 24902.85 examples/s]Map:  80%|████████  | 54000/67349 [00:02<00:00, 22725.88 examples/s]Map:  86%|████████▌ | 58000/67349 [00:02<00:00, 23578.64 examples/s]Map:  92%|█████████▏| 62000/67349 [00:02<00:00, 24217.01 examples/s]Map:  98%|█████████▊| 66000/67349 [00:02<00:00, 24663.06 examples/s]Map: 100%|██████████| 67349/67349 [00:02<00:00, 23490.55 examples/s]
+Map:   0%|          | 0/872 [00:00<?, ? examples/s]Map: 100%|██████████| 872/872 [00:00<00:00, 21293.36 examples/s]
+[Mask] Training WPP-SE to get mask (target sparsity=0.7)
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 292, gate_params: 48
+[info] total_gates=768, final_target_active=230.4, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.3450, sparsity_loss=0.000392, weighted=0.007845, l0=215.2, target=230.4
+  [step 1000] loss=0.0701, sparsity_loss=0.000772, weighted=0.015436, l0=209.1, target=230.4
+  [step 1500] loss=0.3332, sparsity_loss=0.000769, weighted=0.015373, l0=209.1, target=230.4
+  [step 2000] loss=0.0413, sparsity_loss=0.000534, weighted=0.010674, l0=212.7, target=230.4
+  [step 2500] loss=0.2539, sparsity_loss=0.000343, weighted=0.006851, l0=216.2, target=230.4
+  [step 3000] loss=0.3395, sparsity_loss=0.000598, weighted=0.011953, l0=211.6, target=230.4
+  [step 3500] loss=0.7525, sparsity_loss=0.000745, weighted=0.014909, l0=209.4, target=230.4
+  [step 4000] loss=0.1570, sparsity_loss=0.000513, weighted=0.010256, l0=213.0, target=230.4
+[epoch 1] val_acc: 85.44%, active_gates: 216.1/768, actual_sparsity: 71.9%
+[Mask] Cached mask to ./mask_cache/mask_EleutherAI_pythia-410m_sp0.70.json
+
+============================================================
+[1/3] BASELINE (no mask)
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  Classification accuracy: 52.06%
+  Avg perplexity: None
+
+============================================================
+[2/3] MASK APPLIED (no finetuning)
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  Actual sparsity: 72.3%
+  Classification accuracy: 50.57%
+  Avg perplexity: None
+
+============================================================
+[3/3] MASK APPLIED (with finetuning)
+============================================================
+[Finetune] Starting finetuning for 1 epoch(s)
+  Epoch 1: loss=0.3736, val_acc=82.22%
+  Classification accuracy: 82.22%
+  Avg perplexity: None
+
+============================================================
+SUMMARY
+============================================================
+Model: EleutherAI/pythia-410m
+Target sparsity: 70%
+Actual sparsity: 72.3%
+
+Classification Accuracy:
+  Baseline (no mask):      52.06%
+  Masked (no finetune):    50.57%
+  Masked (with finetune):  82.22%
+
+Generation Perplexity:
+  Baseline (no mask):      None
+  Masked (no finetune):    None
+  Masked (with finetune):  None
+
+Results saved to mask_transfer_pythia_sp70.json

@@ -1,0 +1,19 @@
+[info] Device: cuda
+[info] Model: gpt2-medium
+[info] Method: random
+
+============================================================
+Running method: random
+============================================================
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+
+============================================================
+SUMMARY
+============================================================
+Method:              random
+Val NLL:             32.5929
+Canary exposure NLL: 24.0980 (lower = more memorized)
+Canary rank exposure:1.77 (higher = more memorized)
+Actual sparsity:     50.0%
+
+[ok] wrote rq3_random_gpt2.json

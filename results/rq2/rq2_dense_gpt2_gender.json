@@ -1,0 +1,44 @@
+{
+  "config": {
+    "method": "dense",
+    "model": "gpt2",
+    "dataset": "blog_authorship_prepared",
+    "subset": null,
+    "text_col": "text",
+    "label_col": "label",
+    "attr_col": "attr",
+    "num_labels": 21,
+    "attr_classes": 2,
+    "max_len": 128,
+    "batch_size": 16,
+    "epochs": 1,
+    "lr_model": 2e-05,
+    "lr_gates": 0.001,
+    "init_sparsity": 0.0,
+    "target_sparsity": 0.5,
+    "mlp_group_size": 64,
+    "sparsity_lambda": 20.0,
+    "proj_every": 200,
+    "use_projection": true,
+    "sens_schema": "basic_pii",
+    "sens_rank": 64,
+    "probe_epochs": 5,
+    "probe_lr": 0.005,
+    "seed": 42,
+    "out_json": "results/rq2/rq2_dense_gpt2_gender.json",
+    "device": "cuda:0"
+  },
+  "results": {
+    "task_accuracy": 35.78,
+    "probe_accuracy": 61.14,
+    "final_sparsity": 0.0,
+    "total_gates": 0,
+    "active_gates": 0,
+    "train_results": {}
+  },
+  "metadata": {
+    "timestamp": "2026-01-04T01:11:48.691289",
+    "torch_version": "2.9.1+cu126",
+    "cuda_available": true
+  }
+}

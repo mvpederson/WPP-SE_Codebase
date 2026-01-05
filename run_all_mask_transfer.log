@@ -1,0 +1,224 @@
+nohup: ignoring input
+######################################################################
+# FULL MASK TRANSFER EXPERIMENT SUITE
+# Started: Tue 30 Dec 2025 03:03:19 AM EST
+# GPU: 1
+# Models: bert gpt2 pythia
+# Sparsities: 0.3 0.5 0.7
+######################################################################
+
+
+######################################################################
+# PART 1: Basic Mask Transfer
+# (3 models × 3 sparsities = 9 experiments)
+######################################################################
+
+======================================================================
+[1] 03:03:19 | Basic: bert @ 30% sparsity
+======================================================================
+[SUCCESS] mask_transfer_bert_sp30.json
+
+======================================================================
+[2] 03:27:13 | Basic: bert @ 50% sparsity
+======================================================================
+[SUCCESS] mask_transfer_bert_sp50.json
+
+======================================================================
+[3] 03:39:26 | Basic: bert @ 70% sparsity
+======================================================================
+[SUCCESS] mask_transfer_bert_sp70.json
+
+======================================================================
+[4] 04:03:42 | Basic: gpt2 @ 30% sparsity
+======================================================================
+[SUCCESS] mask_transfer_gpt2_sp30.json
+
+======================================================================
+[5] 05:29:40 | Basic: gpt2 @ 50% sparsity
+======================================================================
+[SUCCESS] mask_transfer_gpt2_sp50.json
+
+======================================================================
+[6] 06:56:08 | Basic: gpt2 @ 70% sparsity
+======================================================================
+[SUCCESS] mask_transfer_gpt2_sp70.json
+
+======================================================================
+[7] 08:23:20 | Basic: pythia @ 30% sparsity
+======================================================================
+[SUCCESS] mask_transfer_pythia_sp30.json
+
+======================================================================
+[8] 09:44:56 | Basic: pythia @ 50% sparsity
+======================================================================
+[SUCCESS] mask_transfer_pythia_sp50.json
+
+======================================================================
+[9] 11:07:06 | Basic: pythia @ 70% sparsity
+======================================================================
+[SUCCESS] mask_transfer_pythia_sp70.json
+
+
+######################################################################
+# PART 2: Comprehensive Mask Transfer
+# (3 models × 1 comprehensive run each = 3 experiments)
+# Each comprehensive run tests 3 mask types × 4 conditions × 3 sparsities
+######################################################################
+
+======================================================================
+[10] 12:28:55 | Comprehensive: bert
+======================================================================
+[SUCCESS] mask_transfer_comprehensive_bert.json
+
+======================================================================
+[11] 20:05:16 | Comprehensive: gpt2
+======================================================================
+[SUCCESS] mask_transfer_comprehensive_gpt2.json
+
+======================================================================
+[12] 23:27:24 | Comprehensive: pythia
+======================================================================
+[SUCCESS] mask_transfer_comprehensive_pythia.json
+
+
+######################################################################
+# COMPLETED
+# Finished: Fri 02 Jan 2026 01:31:43 AM EST
+# Success: 12/12
+# Failed: 0/12
+# Duration: 70h 28m 24s
+######################################################################
+
+Output files (Basic):
+
+Output files (Comprehensive):
+-rw-rw-r-- 1 mpederso mpederso 43K Dec 30 20:05 mask_transfer_comprehensive_bert.json
+-rw-rw-r-- 1 mpederso mpederso 44K Dec 31 23:27 mask_transfer_comprehensive_gpt2.json
+-rw-rw-r-- 1 mpederso mpederso 44K Jan  2 01:31 mask_transfer_comprehensive_pythia.json
+
+######################################################################
+# QUICK RESULTS SUMMARY
+######################################################################
+
+=== mask_transfer_comprehensive_bert.json ===
+Sparsity 30%:
+  wpp_se_fresh: 50.1%
+  wpp_se_fresh_ft: 90.0%
+  wpp_se_pretrained: 91.6%
+  wpp_se_pretrained_ft: 91.3%
+  random_fresh: 50.9%
+  random_fresh_ft: 91.4%
+  random_pretrained: 83.6%
+  random_pretrained_ft: 88.8%
+  magnitude_fresh: 62.0%
+  magnitude_fresh_ft: 90.5%
+  magnitude_pretrained: 87.7%
+  magnitude_pretrained_ft: 90.9%
+Sparsity 50%:
+  wpp_se_fresh: 50.1%
+  wpp_se_fresh_ft: 90.0%
+  wpp_se_pretrained: 91.6%
+  wpp_se_pretrained_ft: 91.3%
+  random_fresh: 50.9%
+  random_fresh_ft: 90.8%
+  random_pretrained: 51.1%
+  random_pretrained_ft: 90.5%
+  magnitude_fresh: 49.1%
+  magnitude_fresh_ft: 88.4%
+  magnitude_pretrained: 50.9%
+  magnitude_pretrained_ft: 90.6%
+Sparsity 70%:
+  wpp_se_fresh: 50.1%
+  wpp_se_fresh_ft: 90.0%
+  wpp_se_pretrained: 91.6%
+  wpp_se_pretrained_ft: 91.3%
+  random_fresh: 50.9%
+  random_fresh_ft: 88.2%
+  random_pretrained: 50.9%
+  random_pretrained_ft: 89.1%
+  magnitude_fresh: 49.1%
+  magnitude_fresh_ft: 88.9%
+  magnitude_pretrained: 50.9%
+  magnitude_pretrained_ft: 88.6%
+
+=== mask_transfer_comprehensive_gpt2.json ===
+Sparsity 30%:
+  wpp_se_fresh: 50.9%
+  wpp_se_fresh_ft: 93.3%
+  wpp_se_pretrained: 92.1%
+  wpp_se_pretrained_ft: 93.3%
+  random_fresh: 49.1%
+  random_fresh_ft: 92.8%
+  random_pretrained: 92.9%
+  random_pretrained_ft: 92.2%
+  magnitude_fresh: 49.1%
+  magnitude_fresh_ft: 91.2%
+  magnitude_pretrained: 89.0%
+  magnitude_pretrained_ft: 90.5%
+Sparsity 50%:
+  wpp_se_fresh: 50.9%
+  wpp_se_fresh_ft: 93.3%
+  wpp_se_pretrained: 92.1%
+  wpp_se_pretrained_ft: 93.3%
+  random_fresh: 49.1%
+  random_fresh_ft: 84.7%
+  random_pretrained: 63.2%
+  random_pretrained_ft: 89.3%
+  magnitude_fresh: 49.2%
+  magnitude_fresh_ft: 90.6%
+  magnitude_pretrained: 69.7%
+  magnitude_pretrained_ft: 89.9%
+Sparsity 70%:
+  wpp_se_fresh: 50.9%
+  wpp_se_fresh_ft: 93.3%
+  wpp_se_pretrained: 92.1%
+  wpp_se_pretrained_ft: 93.3%
+  random_fresh: 48.7%
+  random_fresh_ft: 81.3%
+  random_pretrained: 54.8%
+  random_pretrained_ft: 84.1%
+  magnitude_fresh: 51.0%
+  magnitude_fresh_ft: 82.3%
+  magnitude_pretrained: 47.9%
+  magnitude_pretrained_ft: 83.7%
+
+=== mask_transfer_comprehensive_pythia.json ===
+Sparsity 30%:
+  wpp_se_fresh: 47.5%
+  wpp_se_fresh_ft: 86.0%
+  wpp_se_pretrained: 87.2%
+  wpp_se_pretrained_ft: 87.3%
+  random_fresh: 53.0%
+  random_fresh_ft: 85.2%
+  random_pretrained: 85.2%
+  random_pretrained_ft: 88.5%
+  magnitude_fresh: 48.6%
+  magnitude_fresh_ft: 86.4%
+  magnitude_pretrained: 85.9%
+  magnitude_pretrained_ft: 86.9%
+Sparsity 50%:
+  wpp_se_fresh: 47.5%
+  wpp_se_fresh_ft: 86.0%
+  wpp_se_pretrained: 87.2%
+  wpp_se_pretrained_ft: 87.3%
+  random_fresh: 52.6%
+  random_fresh_ft: 86.6%
+  random_pretrained: 69.5%
+  random_pretrained_ft: 86.8%
+  magnitude_fresh: 47.8%
+  magnitude_fresh_ft: 83.8%
+  magnitude_pretrained: 55.3%
+  magnitude_pretrained_ft: 86.5%
+Sparsity 70%:
+  wpp_se_fresh: 47.5%
+  wpp_se_fresh_ft: 86.0%
+  wpp_se_pretrained: 87.2%
+  wpp_se_pretrained_ft: 87.3%
+  random_fresh: 50.2%
+  random_fresh_ft: 85.8%
+  random_pretrained: 55.7%
+  random_pretrained_ft: 84.6%
+  magnitude_fresh: 52.2%
+  magnitude_fresh_ft: 84.7%
+  magnitude_pretrained: 57.0%
+  magnitude_pretrained_ft: 86.1%

@@ -1,0 +1,74 @@
+{
+  "builder_name": "csv",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "blog_authorship_corpus",
+  "dataset_size": 811406632,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/tasksource/blog_authorship_corpus@8d658f137b1844d28b533f67888a6d244f6cc28a/blogtext.csv": {
+      "num_bytes": 800419647,
+      "checksum": null
+    }
+  },
+  "download_size": 800419647,
+  "features": {
+    "id": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "gender": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "age": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "topic": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "sign": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "date": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "text": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "label": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "attr": {
+      "dtype": "int64",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 1611826279,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 811406632,
+      "num_examples": 681284,
+      "shard_lengths": [
+        430000,
+        251284
+      ],
+      "dataset_name": "blog_authorship_corpus"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

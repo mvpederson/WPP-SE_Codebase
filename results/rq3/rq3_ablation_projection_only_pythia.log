@@ -1,0 +1,18 @@
+[info] Device: cuda
+[info] Model: EleutherAI/pythia-410m
+[info] Method: ablation_projection_only
+
+============================================================
+Running method: ablation_projection_only
+============================================================
+
+============================================================
+SUMMARY
+============================================================
+Method:              ablation_projection_only
+Val NLL:             3.1919
+Canary exposure NLL: 7.1679 (lower = more memorized)
+Canary rank exposure:0.81 (higher = more memorized)
+Actual sparsity:     0.0%
+
+[ok] wrote rq3_ablation_projection_only_pythia.json

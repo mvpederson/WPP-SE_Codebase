@@ -1,0 +1,19 @@
+[info] Device: cuda
+[info] Model: gpt2-medium
+[info] Method: dense
+
+============================================================
+Running method: dense
+============================================================
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+
+============================================================
+SUMMARY
+============================================================
+Method:              dense
+Val NLL:             2.9862
+Canary exposure NLL: 5.3722 (lower = more memorized)
+Canary rank exposure:6.02 (higher = more memorized)
+Actual sparsity:     0.0%
+
+[ok] wrote rq3_dense_gpt2.json

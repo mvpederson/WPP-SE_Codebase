@@ -1,0 +1,19 @@
+[info] Device: cuda
+[info] Model: gpt2-medium
+[info] Method: magnitude
+
+============================================================
+Running method: magnitude
+============================================================
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+
+============================================================
+SUMMARY
+============================================================
+Method:              magnitude
+Val NLL:             5.6420
+Canary exposure NLL: 6.9245 (lower = more memorized)
+Canary rank exposure:6.02 (higher = more memorized)
+Actual sparsity:     50.0%
+
+[ok] wrote rq3_magnitude_gpt2.json

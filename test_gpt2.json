@@ -1,0 +1,44 @@
+{
+  "config": {
+    "model": "gpt2-medium",
+    "dataset": "stanfordnlp/sst2",
+    "subset": null,
+    "text_col": "sentence",
+    "label_col": "label",
+    "num_labels": 2,
+    "max_len": 64,
+    "batch_size": 4,
+    "epochs": 1,
+    "sparsities": [
+      0.3
+    ],
+    "mlp_group_size": 64,
+    "sparsity_lambda": 20.0,
+    "sparsity_schedule": "fixed",
+    "sparsity_loss_type": "quadratic",
+    "init_at_target": false,
+    "gate_nudge_strength": 0.05,
+    "use_projection": true,
+    "proj_every": 200,
+    "sens_schema": "basic_pii",
+    "sens_rank": 64,
+    "seed": 42,
+    "device": "cuda",
+    "log_every_steps": 500,
+    "gradient_checkpointing": false
+  },
+  "results": [
+    {
+      "target_sparsity": 0.3,
+      "actual_sparsity": 0.30989583333333337,
+      "val_acc": 88.9908256880734,
+      "mi_proxy_abs_entropy_gap": 0.0074609271793461066,
+      "mask_kept": 530,
+      "mask_total": 768,
+      "train_stats": {
+        "best_val_acc": 88.9908256880734,
+        "steps": 16838.0
+      }
+    }
+  ]
+}

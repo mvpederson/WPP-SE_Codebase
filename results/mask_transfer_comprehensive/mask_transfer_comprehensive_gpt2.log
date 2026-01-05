@@ -1,0 +1,299 @@
+Device: cuda
+Map:   0%|          | 0/67349 [00:00<?, ? examples/s]Map:   3%|▎         | 2000/67349 [00:00<00:04, 15121.88 examples/s]Map:   9%|▉         | 6000/67349 [00:00<00:02, 20455.49 examples/s]Map:  15%|█▍        | 10000/67349 [00:00<00:02, 21643.66 examples/s]Map:  21%|██        | 14000/67349 [00:00<00:02, 20031.51 examples/s]Map:  27%|██▋       | 18000/67349 [00:00<00:02, 21145.77 examples/s]Map:  33%|███▎      | 22000/67349 [00:01<00:02, 21672.41 examples/s]Map:  39%|███▊      | 26000/67349 [00:01<00:01, 22220.95 examples/s]Map:  45%|████▍     | 30000/67349 [00:01<00:01, 22427.24 examples/s]Map:  50%|█████     | 34000/67349 [00:01<00:01, 22576.40 examples/s]Map:  56%|█████▋    | 38000/67349 [00:01<00:01, 22544.91 examples/s]Map:  62%|██████▏   | 42000/67349 [00:01<00:01, 22742.59 examples/s]Map:  68%|██████▊   | 46000/67349 [00:02<00:00, 22789.67 examples/s]Map:  74%|███████▍  | 50000/67349 [00:02<00:00, 22928.31 examples/s]Map:  80%|████████  | 54000/67349 [00:02<00:00, 22716.34 examples/s]Map:  86%|████████▌ | 58000/67349 [00:02<00:00, 20700.05 examples/s]Map:  92%|█████████▏| 62000/67349 [00:02<00:00, 21220.14 examples/s]Map:  98%|█████████▊| 66000/67349 [00:03<00:00, 21584.60 examples/s]Map: 100%|██████████| 67349/67349 [00:03<00:00, 21603.48 examples/s]
+Map:   0%|          | 0/872 [00:00<?, ? examples/s]Map: 100%|██████████| 872/872 [00:00<00:00, 20152.81 examples/s]
+
+======================================================================
+COMPREHENSIVE MASK TRANSFER EXPERIMENT
+Model: gpt2-medium
+Target Sparsity: 30%
+======================================================================
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[1/4] Generating masks...
+  Training WPP-SE to get learned mask...
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 293, gate_params: 48
+[info] total_gates=768, final_target_active=537.6, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.4926, sparsity_loss=0.000740, weighted=0.014806, l0=558.5, target=537.6
+  [step 1000] loss=0.2277, sparsity_loss=0.000480, weighted=0.009597, l0=554.4, target=537.6
+  [step 1500] loss=0.1249, sparsity_loss=0.000281, weighted=0.005629, l0=550.5, target=537.6
+  [step 2000] loss=0.9208, sparsity_loss=0.000142, weighted=0.002844, l0=546.8, target=537.6
+  [step 2500] loss=0.0392, sparsity_loss=0.000073, weighted=0.001454, l0=544.1, target=537.6
+  [step 3000] loss=0.1595, sparsity_loss=0.000019, weighted=0.000381, l0=541.0, target=537.6
+  [step 3500] loss=0.0580, sparsity_loss=0.000010, weighted=0.000209, l0=540.1, target=537.6
+  [step 4000] loss=0.2945, sparsity_loss=0.000000, weighted=0.000004, l0=537.2, target=537.6
+[epoch 1] val_acc: 92.89%, active_gates: 536.4/768, actual_sparsity: 30.2%
+  WPP-SE (during training) accuracy: 93.46%
+  Generating random mask...
+  Generating magnitude-based mask...
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  wpp_se actual sparsity: 29.0%
+  random actual sparsity: 29.9%
+  magnitude actual sparsity: 29.9%
+
+[2/4] Testing WPP-SE mask...
+  Condition: fresh
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 50.92%
+  Condition: fresh_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 93.35%
+  Condition: pretrained
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 92.09%
+  Condition: pretrained_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 93.35%
+
+[3/4] Testing Random mask...
+  Condition: fresh
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 49.08%
+  Condition: fresh_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 92.78%
+  Condition: pretrained
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 92.89%
+  Condition: pretrained_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 92.20%
+
+[4/4] Testing Magnitude mask...
+  Condition: fresh
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 49.08%
+  Condition: fresh_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 91.17%
+  Condition: pretrained
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 88.99%
+  Condition: pretrained_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 90.48%
+
+======================================================================
+SUMMARY TABLE
+======================================================================
+Condition                     WPP-SE     Random  Magnitude
+----------------------------------------------------------------------
+fresh                          50.92      49.08      49.08
+fresh_ft                       93.35      92.78      91.17
+pretrained                     92.09      92.89      88.99
+pretrained_ft                  93.35      92.20      90.48
+----------------------------------------------------------------------
+WPP-SE (during training)       93.46
+
+======================================================================
+COMPREHENSIVE MASK TRANSFER EXPERIMENT
+Model: gpt2-medium
+Target Sparsity: 50%
+======================================================================
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[1/4] Generating masks...
+  Training WPP-SE to get learned mask...
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 293, gate_params: 48
+[info] total_gates=768, final_target_active=384.0, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.1244, sparsity_loss=0.000026, weighted=0.000530, l0=388.0, target=384.0
+  [step 1000] loss=0.2966, sparsity_loss=0.000001, weighted=0.000020, l0=384.8, target=384.0
+  [step 1500] loss=0.0857, sparsity_loss=0.000002, weighted=0.000032, l0=383.0, target=384.0
+  [step 2000] loss=0.2157, sparsity_loss=0.000009, weighted=0.000185, l0=381.7, target=384.0
+  [step 2500] loss=0.0514, sparsity_loss=0.000016, weighted=0.000317, l0=380.9, target=384.0
+  [step 3000] loss=0.4506, sparsity_loss=0.000014, weighted=0.000280, l0=381.1, target=384.0
+  [step 3500] loss=0.2353, sparsity_loss=0.000030, weighted=0.000593, l0=379.8, target=384.0
+  [step 4000] loss=0.0259, sparsity_loss=0.000022, weighted=0.000433, l0=380.4, target=384.0
+[epoch 1] val_acc: 91.40%, active_gates: 381.1/768, actual_sparsity: 50.4%
+  WPP-SE (during training) accuracy: 91.63%
+  Generating random mask...
+  Generating magnitude-based mask...
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  wpp_se actual sparsity: 43.8%
+  random actual sparsity: 50.0%
+  magnitude actual sparsity: 50.0%
+
+[2/4] Testing WPP-SE mask...
+  Condition: fresh
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 50.92%
+  Condition: fresh_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 93.35%
+  Condition: pretrained
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 92.09%
+  Condition: pretrained_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 93.35%
+
+[3/4] Testing Random mask...
+  Condition: fresh
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 49.08%
+  Condition: fresh_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 84.75%
+  Condition: pretrained
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 63.19%
+  Condition: pretrained_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 89.33%
+
+[4/4] Testing Magnitude mask...
+  Condition: fresh
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 49.20%
+  Condition: fresh_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 90.60%
+  Condition: pretrained
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 69.72%
+  Condition: pretrained_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 89.91%
+
+======================================================================
+SUMMARY TABLE
+======================================================================
+Condition                     WPP-SE     Random  Magnitude
+----------------------------------------------------------------------
+fresh                          50.92      49.08      49.20
+fresh_ft                       93.35      84.75      90.60
+pretrained                     92.09      63.19      69.72
+pretrained_ft                  93.35      89.33      89.91
+----------------------------------------------------------------------
+WPP-SE (during training)       91.63
+
+======================================================================
+COMPREHENSIVE MASK TRANSFER EXPERIMENT
+Model: gpt2-medium
+Target Sparsity: 70%
+======================================================================
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[1/4] Generating masks...
+  Training WPP-SE to get learned mask...
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 293, gate_params: 48
+[info] total_gates=768, final_target_active=230.4, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.1736, sparsity_loss=0.000012, weighted=0.000247, l0=227.7, target=230.4
+  [step 1000] loss=0.0992, sparsity_loss=0.000341, weighted=0.006817, l0=216.2, target=230.4
+  [step 1500] loss=0.1339, sparsity_loss=0.000761, weighted=0.015224, l0=209.2, target=230.4
+  [step 2000] loss=0.1157, sparsity_loss=0.001015, weighted=0.020300, l0=205.9, target=230.4
+  [step 2500] loss=0.0373, sparsity_loss=0.001043, weighted=0.020866, l0=205.6, target=230.4
+  [step 3000] loss=0.4677, sparsity_loss=0.001130, weighted=0.022604, l0=204.6, target=230.4
+  [step 3500] loss=0.2994, sparsity_loss=0.001577, weighted=0.031541, l0=199.9, target=230.4
+  [step 4000] loss=0.0956, sparsity_loss=0.002535, weighted=0.050695, l0=191.7, target=230.4
+[epoch 1] val_acc: 91.40%, active_gates: 188.0/768, actual_sparsity: 75.5%
+  WPP-SE (during training) accuracy: 91.28%
+  Generating random mask...
+  Generating magnitude-based mask...
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  wpp_se actual sparsity: 80.3%
+  random actual sparsity: 69.9%
+  magnitude actual sparsity: 69.9%
+
+[2/4] Testing WPP-SE mask...
+  Condition: fresh
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 50.92%
+  Condition: fresh_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 93.35%
+  Condition: pretrained
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 92.09%
+  Condition: pretrained_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 93.35%
+
+[3/4] Testing Random mask...
+  Condition: fresh
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 48.74%
+  Condition: fresh_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 81.31%
+  Condition: pretrained
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 54.82%
+  Condition: pretrained_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 84.06%
+
+[4/4] Testing Magnitude mask...
+  Condition: fresh
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 51.03%
+  Condition: fresh_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 82.34%
+  Condition: pretrained
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 47.94%
+  Condition: pretrained_ft
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+    Accuracy: 83.72%
+
+======================================================================
+SUMMARY TABLE
+======================================================================
+Condition                     WPP-SE     Random  Magnitude
+----------------------------------------------------------------------
+fresh                          50.92      48.74      51.03
+fresh_ft                       93.35      81.31      82.34
+pretrained                     92.09      54.82      47.94
+pretrained_ft                  93.35      84.06      83.72
+----------------------------------------------------------------------
+WPP-SE (during training)       91.28
+
+Results saved to mask_transfer_comprehensive_gpt2.json

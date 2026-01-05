@@ -1,0 +1,40 @@
+[info] Device: cuda
+[info] Model: EleutherAI/pythia-410m
+[info] Dataset: blog_authorship_prepared
+[info] Method: wpp_se
+[info] Loaded dataset from disk: blog_authorship_prepared
+[info] Train size: 50000, Test size: 5000
+Map:   0%|          | 0/50000 [00:00<?, ? examples/s]Map:   2%|▏         | 1000/50000 [00:00<00:08, 6064.90 examples/s]Map:   6%|▌         | 3000/50000 [00:00<00:05, 8870.38 examples/s]Map:   8%|▊         | 4000/50000 [00:00<00:05, 8526.27 examples/s]Map:  12%|█▏        | 6000/50000 [00:00<00:04, 9203.84 examples/s]Map:  16%|█▌        | 8000/50000 [00:00<00:04, 9773.58 examples/s]Map:  20%|██        | 10000/50000 [00:01<00:03, 10081.21 examples/s]Map:  22%|██▏       | 11000/50000 [00:01<00:04, 9748.13 examples/s] Map:  24%|██▍       | 12000/50000 [00:01<00:03, 9626.04 examples/s]Map:  28%|██▊       | 14000/50000 [00:01<00:03, 9635.70 examples/s]Map:  30%|███       | 15000/50000 [00:01<00:03, 8904.99 examples/s]Map:  32%|███▏      | 16000/50000 [00:01<00:03, 9006.10 examples/s]Map:  34%|███▍      | 17000/50000 [00:01<00:03, 9169.98 examples/s]Map:  36%|███▌      | 18000/50000 [00:01<00:03, 9131.36 examples/s]Map:  38%|███▊      | 19000/50000 [00:02<00:03, 9006.63 examples/s]Map:  40%|████      | 20000/50000 [00:02<00:03, 9214.54 examples/s]Map:  42%|████▏     | 21000/50000 [00:02<00:03, 9371.40 examples/s]Map:  46%|████▌     | 23000/50000 [00:02<00:02, 9675.77 examples/s]Map:  50%|█████     | 25000/50000 [00:02<00:02, 10054.46 examples/s]Map:  52%|█████▏    | 26000/50000 [00:02<00:02, 9806.16 examples/s] Map:  54%|█████▍    | 27000/50000 [00:02<00:02, 9824.11 examples/s]Map:  56%|█████▌    | 28000/50000 [00:02<00:02, 9841.89 examples/s]Map:  58%|█████▊    | 29000/50000 [00:03<00:02, 9654.85 examples/s]Map:  60%|██████    | 30000/50000 [00:03<00:02, 9486.16 examples/s]Map:  62%|██████▏   | 31000/50000 [00:03<00:01, 9589.83 examples/s]Map:  66%|██████▌   | 33000/50000 [00:03<00:01, 9368.67 examples/s]Map:  70%|███████   | 35000/50000 [00:03<00:01, 9853.60 examples/s]Map:  72%|███████▏  | 36000/50000 [00:03<00:01, 9859.28 examples/s]Map:  74%|███████▍  | 37000/50000 [00:03<00:01, 9719.35 examples/s]Map:  76%|███████▌  | 38000/50000 [00:04<00:01, 9267.40 examples/s]Map:  78%|███████▊  | 39000/50000 [00:04<00:01, 9199.28 examples/s]Map:  80%|████████  | 40000/50000 [00:04<00:01, 9382.71 examples/s]Map:  82%|████████▏ | 41000/50000 [00:04<00:00, 9444.22 examples/s]Map:  84%|████████▍ | 42000/50000 [00:04<00:00, 9161.98 examples/s]Map:  88%|████████▊ | 44000/50000 [00:04<00:00, 8894.70 examples/s]Map:  92%|█████████▏| 46000/50000 [00:04<00:00, 9522.42 examples/s]Map:  96%|█████████▌| 48000/50000 [00:05<00:00, 9648.58 examples/s]Map: 100%|██████████| 50000/50000 [00:05<00:00, 9670.97 examples/s]Map: 100%|██████████| 50000/50000 [00:05<00:00, 9376.87 examples/s]
+Map:   0%|          | 0/5000 [00:00<?, ? examples/s]Map:  20%|██        | 1000/5000 [00:00<00:00, 9660.69 examples/s]Map:  60%|██████    | 3000/5000 [00:00<00:00, 9878.85 examples/s]Map:  80%|████████  | 4000/5000 [00:00<00:00, 8932.20 examples/s]Map: 100%|██████████| 5000/5000 [00:00<00:00, 8821.74 examples/s]Map: 100%|██████████| 5000/5000 [00:00<00:00, 8893.73 examples/s]
+
+============================================================
+Running method: wpp_se
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[info] Building sensitive basis for projection...
+[info] Sensitive token IDs: 18
+[info] Sensitive basis shape: torch.Size([1024, 18])
+[debug] base_params: 292, gate_params: 48
+[info] total_gates=768, final_target_active=384.0, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=2.3260, sparsity_loss=0.000001, weighted=0.000022, l0=384.8, target=384.0
+  [step 1000] loss=1.8225, sparsity_loss=0.000007, weighted=0.000148, l0=381.9, target=384.0
+  [step 1500] loss=2.0613, sparsity_loss=0.000004, weighted=0.000082, l0=382.4, target=384.0
+  [step 2000] loss=1.8972, sparsity_loss=0.000004, weighted=0.000073, l0=382.5, target=384.0
+  [step 2500] loss=2.6674, sparsity_loss=0.000003, weighted=0.000056, l0=382.7, target=384.0
+  [step 3000] loss=1.9727, sparsity_loss=0.000003, weighted=0.000061, l0=382.7, target=384.0
+[epoch 1] val_acc: 39.86%, active_gates: 383.4/768, actual_sparsity: 50.1%
+
+[info] Evaluating attribute inference attack...
+[result] Probe accuracy: 58.04%
+
+[ok] Results saved to rq2_wpp_se_pythia_gender.json
+
+============================================================
+SUMMARY
+============================================================
+Method:                wpp_se
+Task accuracy:         39.86%
+Probe accuracy:        58.04% (lower = better privacy)
+Final sparsity:        54.6%
+Active gates:          349/768

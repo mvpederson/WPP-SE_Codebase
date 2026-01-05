@@ -1,0 +1,21 @@
+[
+  {
+    "target_sparsity": 0.5,
+    "actual_sparsity": 0.75,
+    "val_acc": 78.21100917431193,
+    "mi_proxy_abs_entropy_gap": 0.021380416065426178,
+    "mask_kept": 2,
+    "mask_total": 8,
+    "train_stats": {
+      "best_val_acc": 78.21100917431193,
+      "steps": 1053.0
+    },
+    "config": {
+      "use_projection": false,
+      "sparsity_lambda": 50.0,
+      "sparsity_schedule": "fixed",
+      "sparsity_loss_type": "quadratic",
+      "init_at_target": false
+    }
+  }
+]

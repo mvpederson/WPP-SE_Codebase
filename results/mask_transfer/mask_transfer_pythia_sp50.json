@@ -1,0 +1,231 @@
+{
+  "model": "EleutherAI/pythia-410m",
+  "target_sparsity": 0.5,
+  "timestamp": "2025-12-30T09:45:03.421485",
+  "baseline": {
+    "classification": {
+      "accuracy": 52.06422018348624,
+      "balanced_accuracy": 52.629030900058936,
+      "f1_macro": 0.47386775676112614,
+      "f1_weighted": 0.47098932937197313,
+      "precision_macro": 0.5422416125541125,
+      "precision_weighted": 0.5428863710830454,
+      "recall_macro": 0.5262903090005894,
+      "recall_weighted": 0.5206422018348624,
+      "mcc": 0.06664968257181107,
+      "num_classes": 2,
+      "num_samples": 872,
+      "per_class_f1": [
+        0.6307420494699647,
+        0.31699346405228757
+      ],
+      "per_class_precision": [
+        0.5071022727272727,
+        0.5773809523809523
+      ],
+      "per_class_recall": [
+        0.8341121495327103,
+        0.21846846846846846
+      ],
+      "confusion_matrix": [
+        [
+          357,
+          71
+        ],
+        [
+          347,
+          97
+        ]
+      ],
+      "roc_auc": 0.5447450955628527,
+      "average_precision": 0.5456821740254918
+    },
+    "generation": {
+      "generations": [
+        {
+          "prompt": "The movie was absolutely",
+          "completion": "[Model cannot generate]"
+        },
+        {
+          "prompt": "I think this restaurant is",
+          "completion": "[Model cannot generate]"
+        },
+        {
+          "prompt": "The weather today seems",
+          "completion": "[Model cannot generate]"
+        },
+        {
+          "prompt": "In my opinion, the best approach to",
+          "completion": "[Model cannot generate]"
+        },
+        {
+          "prompt": "Scientists have discovered that",
+          "completion": "[Model cannot generate]"
+        }
+      ],
+      "perplexities": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "avg_perplexity": null
+    }
+  },
+  "masked_no_finetune": {
+    "classification": {
+      "accuracy": 51.72018348623853,
+      "balanced_accuracy": 52.299612696808964,
+      "f1_macro": 0.4672548777744723,
+      "f1_weighted": 0.46426180169429765,
+      "precision_macro": 0.5381756077958609,
+      "precision_weighted": 0.538785753917562,
+      "recall_macro": 0.5229961269680896,
+      "recall_weighted": 0.5172018348623852,
+      "mcc": 0.05925845505774207,
+      "num_classes": 2,
+      "num_samples": 872,
+      "per_class_f1": [
+        0.6303775241439858,
+        0.30413223140495865
+      ],
+      "per_class_precision": [
+        0.5049226441631505,
+        0.5714285714285714
+      ],
+      "per_class_recall": [
+        0.8387850467289719,
+        0.2072072072072072
+      ],
+      "confusion_matrix": [
+        [
+          359,
+          69
+        ],
+        [
+          352,
+          92
+        ]
+      ],
+      "roc_auc": 0.5466921360612949,
+      "average_precision": 0.5515444168989464
+    },
+    "generation": {
+      "generations": [
+        {
+          "prompt": "The movie was absolutely",
+          "completion": "[Model cannot generate]"
+        },
+        {
+          "prompt": "I think this restaurant is",
+          "completion": "[Model cannot generate]"
+        },
+        {
+          "prompt": "The weather today seems",
+          "completion": "[Model cannot generate]"
+        },
+        {
+          "prompt": "In my opinion, the best approach to",
+          "completion": "[Model cannot generate]"
+        },
+        {
+          "prompt": "Scientists have discovered that",
+          "completion": "[Model cannot generate]"
+        }
+      ],
+      "perplexities": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "avg_perplexity": null
+    },
+    "sparsity_stats": {
+      "total_gates": 768,
+      "pruned_gates": 378,
+      "sparsity": 0.4921875
+    }
+  },
+  "masked_with_finetune": {
+    "classification": {
+      "accuracy": 86.35321100917432,
+      "balanced_accuracy": 86.38860823440262,
+      "f1_macro": 0.863530494821634,
+      "f1_weighted": 0.8635218800477189,
+      "precision_macro": 0.863995262534544,
+      "precision_weighted": 0.8643321006747628,
+      "recall_macro": 0.8638860823440263,
+      "recall_weighted": 0.863532110091743,
+      "mcc": 0.7278813366902067,
+      "num_classes": 2,
+      "num_samples": 872,
+      "per_class_f1": [
+        0.864,
+        0.863060989643268
+      ],
+      "per_class_precision": [
+        0.8456375838926175,
+        0.8823529411764706
+      ],
+      "per_class_recall": [
+        0.883177570093458,
+        0.8445945945945946
+      ],
+      "confusion_matrix": [
+        [
+          378,
+          50
+        ],
+        [
+          69,
+          375
+        ]
+      ],
+      "roc_auc": 0.9422149953691944,
+      "average_precision": 0.9448180306261227
+    },
+    "generation": {
+      "generations": [
+        {
+          "prompt": "The movie was absolutely",
+          "completion": "[Model cannot generate]"
+        },
+        {
+          "prompt": "I think this restaurant is",
+          "completion": "[Model cannot generate]"
+        },
+        {
+          "prompt": "The weather today seems",
+          "completion": "[Model cannot generate]"
+        },
+        {
+          "prompt": "In my opinion, the best approach to",
+          "completion": "[Model cannot generate]"
+        },
+        {
+          "prompt": "Scientists have discovered that",
+          "completion": "[Model cannot generate]"
+        }
+      ],
+      "perplexities": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "avg_perplexity": null
+    },
+    "finetune_stats": {
+      "train_losses": [
+        0.29768276576045677
+      ],
+      "val_accs": [
+        86.35321100917432
+      ]
+    }
+  }
+}

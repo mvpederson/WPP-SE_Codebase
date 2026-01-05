@@ -1,0 +1,63 @@
+Using device: cuda
+Loading SST-2 dataset...
+Map:   0%|          | 0/67349 [00:00<?, ? examples/s]Map:   4%|▍         | 3000/67349 [00:00<00:03, 18110.90 examples/s]Map:   9%|▉         | 6000/67349 [00:00<00:03, 16942.76 examples/s]Map:  15%|█▍        | 10000/67349 [00:00<00:02, 19929.24 examples/s]Map:  21%|██        | 14000/67349 [00:00<00:02, 21325.96 examples/s]Map:  27%|██▋       | 18000/67349 [00:00<00:02, 21812.81 examples/s]Map:  33%|███▎      | 22000/67349 [00:01<00:02, 22115.57 examples/s]Map:  39%|███▊      | 26000/67349 [00:01<00:01, 22521.61 examples/s]Map:  45%|████▍     | 30000/67349 [00:01<00:01, 22890.70 examples/s]Map:  50%|█████     | 34000/67349 [00:01<00:01, 22899.58 examples/s]Map:  56%|█████▋    | 38000/67349 [00:01<00:01, 22873.02 examples/s]Map:  62%|██████▏   | 42000/67349 [00:01<00:01, 22748.65 examples/s]Map:  68%|██████▊   | 46000/67349 [00:02<00:00, 22527.40 examples/s]Map:  74%|███████▍  | 50000/67349 [00:02<00:00, 22200.46 examples/s]Map:  80%|████████  | 54000/67349 [00:02<00:00, 20206.77 examples/s]Map:  86%|████████▌ | 58000/67349 [00:02<00:00, 20851.90 examples/s]Map:  92%|█████████▏| 62000/67349 [00:02<00:00, 21326.42 examples/s]Map:  98%|█████████▊| 66000/67349 [00:03<00:00, 21555.19 examples/s]Map: 100%|██████████| 67349/67349 [00:03<00:00, 21443.02 examples/s]
+Map:   0%|          | 0/872 [00:00<?, ? examples/s]Map: 100%|██████████| 872/872 [00:00<00:00, 22038.04 examples/s]
+[Mask] Training WPP-SE to get mask (target sparsity=0.3)
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 293, gate_params: 48
+[info] total_gates=768, final_target_active=537.6, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.2041, sparsity_loss=0.000845, weighted=0.016892, l0=559.9, target=537.6
+  [step 1000] loss=0.0402, sparsity_loss=0.000573, weighted=0.011452, l0=556.0, target=537.6
+  [step 1500] loss=0.6160, sparsity_loss=0.000298, weighted=0.005966, l0=550.9, target=537.6
+  [step 2000] loss=0.1103, sparsity_loss=0.000152, weighted=0.003038, l0=547.1, target=537.6
+  [step 2500] loss=0.2792, sparsity_loss=0.000069, weighted=0.001370, l0=544.0, target=537.6
+  [step 3000] loss=0.2430, sparsity_loss=0.000034, weighted=0.000679, l0=542.1, target=537.6
+  [step 3500] loss=0.1944, sparsity_loss=0.000006, weighted=0.000112, l0=539.4, target=537.6
+  [step 4000] loss=0.3197, sparsity_loss=0.000000, weighted=0.000001, l0=537.4, target=537.6
+[epoch 1] val_acc: 92.20%, active_gates: 536.5/768, actual_sparsity: 30.1%
+[Mask] Cached mask to ./mask_cache/mask_gpt2-medium_sp0.30.json
+
+============================================================
+[1/3] BASELINE (no mask)
+============================================================
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  Classification accuracy: 49.20%
+  Avg perplexity: None
+
+============================================================
+[2/3] MASK APPLIED (no finetuning)
+============================================================
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  Actual sparsity: 29.3%
+  Classification accuracy: 49.08%
+  Avg perplexity: None
+
+============================================================
+[3/3] MASK APPLIED (with finetuning)
+============================================================
+[Finetune] Starting finetuning for 1 epoch(s)
+  Epoch 1: loss=0.2107, val_acc=93.58%
+  Classification accuracy: 93.58%
+  Avg perplexity: None
+
+============================================================
+SUMMARY
+============================================================
+Model: gpt2-medium
+Target sparsity: 30%
+Actual sparsity: 29.3%
+
+Classification Accuracy:
+  Baseline (no mask):      49.20%
+  Masked (no finetune):    49.08%
+  Masked (with finetune):  93.58%
+
+Generation Perplexity:
+  Baseline (no mask):      None
+  Masked (no finetune):    None
+  Masked (with finetune):  None
+
+Results saved to mask_transfer_gpt2_sp30.json

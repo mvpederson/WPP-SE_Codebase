@@ -1,0 +1,170 @@
+========================================================================================================================
+RQ3: COMPREHENSIVE MEMORIZATION/CANARY EXPOSURE REPORT
+========================================================================================================================
+Generated: 2026-01-01 10:40:03
+Models: Pythia-410M, GPT-2 Medium
+
+METRICS EXPLANATION:
+------------------------------------------------------------
+  Canary Exposure NLL: NLL of the injected canary string
+    - HIGHER = BETTER (model doesn't memorize canary)
+  Canary Rank Exposure: Normalized rank among reference strings
+    - HIGHER = BETTER (canary ranks lower = less memorized)
+  Validation NLL: Language modeling quality on held-out data
+    - LOWER = BETTER (model still performs well)
+
+
+========================================================================================================================
+1. EXECUTIVE SUMMARY
+========================================================================================================================
+
+PYTHIA-410M
+------------------------------------------------------------
+  Best Privacy: Random Pruning (Canary NLL: 11.01)
+  Best Utility: Dense (No Compression) (Val NLL: 3.06)
+
+GPT-2 MEDIUM
+------------------------------------------------------------
+  Best Privacy: Random Pruning (Canary NLL: 24.10)
+  Best Utility: Gates Only (Val NLL: 2.98)
+
+
+========================================================================================================================
+2. DETAILED RESULTS BY MODEL
+========================================================================================================================
+
+
+########################################################################################################################
+# MODEL: PYTHIA-410M
+########################################################################################################################
+
+Method                              Canary NLL     Canary Rank         Val NLL     Sparsity    Active Gates
+------------------------------------------------------------------------------------------------------------------------
+Random Pruning                          11.008           0.294           9.422        50.0%              --
+Magnitude Pruning                        7.455           6.022           6.464        50.0%              --
+WPP-SE (Ours)                            7.185           0.774           3.236        39.8%         462/768
+Projection Only                          7.168           0.813           3.192         0.0%              --
+Gates Only                               5.760           6.022           3.098        42.6%         441/768
+Dense (No Compression)                   5.617           5.022           3.055         0.0%              --
+
+
+########################################################################################################################
+# MODEL: GPT-2 MEDIUM
+########################################################################################################################
+
+Method                              Canary NLL     Canary Rank         Val NLL     Sparsity    Active Gates
+------------------------------------------------------------------------------------------------------------------------
+Random Pruning                          24.098           1.774          32.593        50.0%              --
+Magnitude Pruning                        6.924           6.022           5.642        50.0%              --
+WPP-SE (Ours)                            6.905           6.022           3.154        45.4%         419/768
+Projection Only                          6.741           6.022           3.214         0.0%              --
+Dense (No Compression)                   5.372           6.022           2.986         0.0%              --
+Gates Only                               5.295           6.022           2.983        47.4%         404/768
+
+
+========================================================================================================================
+3. METHOD RANKINGS
+========================================================================================================================
+
+PYTHIA-410M
+------------------------------------------------------------
+
+  PRIVACY RANKING (by Canary Exposure NLL, higher = better):
+    1. Random Pruning            11.008
+    2. Magnitude Pruning         7.455
+    3. WPP-SE (Ours)             7.185
+    4. Projection Only           7.168
+    5. Gates Only                5.760
+    6. Dense (No Compression)    5.617
+
+  UTILITY RANKING (by Validation NLL, lower = better):
+    1. Dense (No Compression)    3.055
+    2. Gates Only                3.098
+    3. Projection Only           3.192
+    4. WPP-SE (Ours)             3.236
+    5. Magnitude Pruning         6.464
+    6. Random Pruning            9.422
+
+GPT-2 MEDIUM
+------------------------------------------------------------
+
+  PRIVACY RANKING (by Canary Exposure NLL, higher = better):
+    1. Random Pruning            24.098
+    2. Magnitude Pruning         6.924
+    3. WPP-SE (Ours)             6.905
+    4. Projection Only           6.741
+    5. Dense (No Compression)    5.372
+    6. Gates Only                5.295
+
+  UTILITY RANKING (by Validation NLL, lower = better):
+    1. Gates Only                2.983
+    2. Dense (No Compression)    2.986
+    3. WPP-SE (Ours)             3.154
+    4. Projection Only           3.214
+    5. Magnitude Pruning         5.642
+    6. Random Pruning            32.593
+
+
+========================================================================================================================
+4. KEY FINDINGS
+========================================================================================================================
+
+PYTHIA-410M
+------------------------------------------------------------
+
+  WPP-SE vs Dense (No Compression):
+    Canary NLL: 7.185 vs 5.617 (Δ=+1.568, better privacy)
+    Val NLL: 3.236 vs 3.055 (Δ=+0.181, worse utility)
+    Sparsity: 39.8%
+
+  WPP-SE vs Magnitude Pruning:
+    Canary NLL: 7.185 vs 7.455 (Δ=-0.270, worse privacy)
+    Val NLL: 3.236 vs 6.464 (Δ=-3.228, better utility)
+
+GPT-2 MEDIUM
+------------------------------------------------------------
+
+  WPP-SE vs Dense (No Compression):
+    Canary NLL: 6.905 vs 5.372 (Δ=+1.533, better privacy)
+    Val NLL: 3.154 vs 2.986 (Δ=+0.168, worse utility)
+    Sparsity: 45.4%
+
+  WPP-SE vs Magnitude Pruning:
+    Canary NLL: 6.905 vs 6.924 (Δ=-0.020, worse privacy)
+    Val NLL: 3.154 vs 5.642 (Δ=-2.488, better utility)
+
+
+========================================================================================================================
+5. CROSS-MODEL COMPARISON
+========================================================================================================================
+
+Methods present in all models: magnitude, random, dense, ablation_projection_only, wpp_se, ablation_gates_only
+
+  Gates Only:
+    Pythia-410M: Canary NLL=5.760, Val NLL=3.098, Sparsity=42.6%
+    GPT-2 Medium: Canary NLL=5.295, Val NLL=2.983, Sparsity=47.4%
+
+  Projection Only:
+    Pythia-410M: Canary NLL=7.168, Val NLL=3.192, Sparsity=0.0%
+    GPT-2 Medium: Canary NLL=6.741, Val NLL=3.214, Sparsity=0.0%
+
+  Dense (No Compression):
+    Pythia-410M: Canary NLL=5.617, Val NLL=3.055, Sparsity=0.0%
+    GPT-2 Medium: Canary NLL=5.372, Val NLL=2.986, Sparsity=0.0%
+
+  Magnitude Pruning:
+    Pythia-410M: Canary NLL=7.455, Val NLL=6.464, Sparsity=50.0%
+    GPT-2 Medium: Canary NLL=6.924, Val NLL=5.642, Sparsity=50.0%
+
+  Random Pruning:
+    Pythia-410M: Canary NLL=11.008, Val NLL=9.422, Sparsity=50.0%
+    GPT-2 Medium: Canary NLL=24.098, Val NLL=32.593, Sparsity=50.0%
+
+  WPP-SE (Ours):
+    Pythia-410M: Canary NLL=7.185, Val NLL=3.236, Sparsity=39.8%
+    GPT-2 Medium: Canary NLL=6.905, Val NLL=3.154, Sparsity=45.4%
+
+
+========================================================================================================================
+END OF REPORT
+========================================================================================================================

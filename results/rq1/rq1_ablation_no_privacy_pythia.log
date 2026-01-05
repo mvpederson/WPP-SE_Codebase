@@ -1,0 +1,11 @@
+
+============================================================
+Method: ablation_no_privacy
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[Ablation] No Privacy (standard fine-tuning)
+  [Epoch 1] val_acc=87.50%
+
+[ok] wrote rq1_ablation_no_privacy_pythia.json

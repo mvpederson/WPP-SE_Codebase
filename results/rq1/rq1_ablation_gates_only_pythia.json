@@ -1,0 +1,296 @@
+{
+  "config": {
+    "method": "ablation_gates_only",
+    "model": "EleutherAI/pythia-410m",
+    "dataset": "stanfordnlp/sst2",
+    "subset": null,
+    "text_col": "sentence",
+    "label_col": "label",
+    "num_labels": 2,
+    "max_len": 128,
+    "batch_size": 16,
+    "epochs": 1,
+    "sparsities": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.85
+    ],
+    "mlp_group_size": 64,
+    "sparsity_lambda": 20.0,
+    "sparsity_schedule": "fixed",
+    "sparsity_loss_type": "quadratic",
+    "init_at_target": false,
+    "gate_nudge_strength": 0.1,
+    "use_projection": false,
+    "proj_every": 200,
+    "sens_schema": "basic_pii",
+    "sens_rank": 64,
+    "rank_ratios": [
+      0.9,
+      0.7,
+      0.5,
+      0.3
+    ],
+    "kd_temperature": 4.0,
+    "kd_alpha": 0.5,
+    "kd_epochs": 3,
+    "seed": 42,
+    "device": "cuda",
+    "log_every_steps": 500,
+    "gradient_checkpointing": false
+  },
+  "results": [
+    {
+      "method": "ablation_gates_only",
+      "val_acc": 86.46788990825688,
+      "actual_sparsity": 0.07161458333333337,
+      "target_sparsity": 0.1,
+      "mask_kept": 713,
+      "mask_total": 768,
+      "train_stats": {
+        "best_val_acc": 86.46788990825688,
+        "steps": 4210.0
+      },
+      "mi_proxy_abs_entropy_gap": 0.04325005012017151,
+      "metrics": {
+        "accuracy": 86.46788990825688,
+        "balanced_accuracy": 86.3244085206702,
+        "f1_macro": 0.8634715919645464,
+        "f1_weighted": 0.8637071640851359,
+        "precision_macro": 0.8738923193586827,
+        "precision_weighted": 0.8728962739234271,
+        "recall_macro": 0.863244085206702,
+        "recall_weighted": 0.8646788990825687,
+        "mcc": 0.7370594915235995,
+        "num_classes": 2,
+        "num_samples": 872,
+        "per_class_f1": [
+          0.850632911392405,
+          0.8763102725366876
+        ],
+        "per_class_precision": [
+          0.9281767955801105,
+          0.8196078431372549
+        ],
+        "per_class_recall": [
+          0.7850467289719626,
+          0.9414414414414415
+        ],
+        "confusion_matrix": [
+          [
+            336,
+            92
+          ],
+          [
+            26,
+            418
+          ]
+        ],
+        "roc_auc": 0.9546339563862892,
+        "average_precision": 0.958596952698853
+      }
+    },
+    {
+      "method": "ablation_gates_only",
+      "val_acc": 87.5,
+      "actual_sparsity": 0.2890625,
+      "target_sparsity": 0.3,
+      "mask_kept": 546,
+      "mask_total": 768,
+      "train_stats": {
+        "best_val_acc": 87.5,
+        "steps": 4210.0
+      },
+      "mi_proxy_abs_entropy_gap": 0.04453148149373019,
+      "metrics": {
+        "accuracy": 87.5,
+        "balanced_accuracy": 87.46842637029553,
+        "f1_macro": 0.87486159440611,
+        "f1_weighted": 0.8749379561130837,
+        "precision_macro": 0.8754290685718805,
+        "precision_weighted": 0.8752656138778308,
+        "recall_macro": 0.8746842637029553,
+        "recall_weighted": 0.875,
+        "mcc": 0.7501129625077582,
+        "num_classes": 2,
+        "num_samples": 872,
+        "per_class_f1": [
+          0.8706998813760379,
+          0.8790233074361821
+        ],
+        "per_class_precision": [
+          0.8843373493975903,
+          0.8665207877461707
+        ],
+        "per_class_recall": [
+          0.8574766355140186,
+          0.8918918918918919
+        ],
+        "confusion_matrix": [
+          [
+            367,
+            61
+          ],
+          [
+            48,
+            396
+          ]
+        ],
+        "roc_auc": 0.9485297213100914,
+        "average_precision": 0.9581140311913806
+      }
+    },
+    {
+      "method": "ablation_gates_only",
+      "val_acc": 88.41743119266054,
+      "actual_sparsity": 0.5065104166666667,
+      "target_sparsity": 0.5,
+      "mask_kept": 379,
+      "mask_total": 768,
+      "train_stats": {
+        "best_val_acc": 88.41743119266054,
+        "steps": 4210.0
+      },
+      "mi_proxy_abs_entropy_gap": 0.050882153893688026,
+      "metrics": {
+        "accuracy": 88.41743119266054,
+        "balanced_accuracy": 88.39037635766609,
+        "f1_macro": 0.8840631602503768,
+        "f1_weighted": 0.8841290279103641,
+        "precision_macro": 0.8845047039291644,
+        "precision_weighted": 0.8843655915070343,
+        "recall_macro": 0.8839037635766608,
+        "recall_weighted": 0.8841743119266054,
+        "mcc": 0.768408232520542,
+        "num_classes": 2,
+        "num_samples": 872,
+        "per_class_f1": [
+          0.880473372781065,
+          0.8876529477196886
+        ],
+        "per_class_precision": [
+          0.8920863309352518,
+          0.8769230769230769
+        ],
+        "per_class_recall": [
+          0.8691588785046729,
+          0.8986486486486487
+        ],
+        "confusion_matrix": [
+          [
+            372,
+            56
+          ],
+          [
+            45,
+            399
+          ]
+        ],
+        "roc_auc": 0.9556916729813894,
+        "average_precision": 0.9610381846038518
+      }
+    },
+    {
+      "method": "ablation_gates_only",
+      "val_acc": 84.86238532110092,
+      "actual_sparsity": 0.7317708333333333,
+      "target_sparsity": 0.7,
+      "mask_kept": 206,
+      "mask_total": 768,
+      "train_stats": {
+        "best_val_acc": 84.86238532110092,
+        "steps": 4210.0
+      },
+      "mi_proxy_abs_entropy_gap": 0.029343075447445716,
+      "metrics": {
+        "accuracy": 84.86238532110092,
+        "balanced_accuracy": 84.8867559147933,
+        "f1_macro": 0.8486230568926063,
+        "f1_weighted": 0.8486294274398292,
+        "precision_macro": 0.8488161633168474,
+        "precision_weighted": 0.8490725767912981,
+        "recall_macro": 0.848867559147933,
+        "recall_weighted": 0.8486238532110091,
+        "mcc": 0.697683720571708,
+        "num_classes": 2,
+        "num_samples": 872,
+        "per_class_f1": [
+          0.8482758620689655,
+          0.8489702517162472
+        ],
+        "per_class_precision": [
+          0.834841628959276,
+          0.8627906976744186
+        ],
+        "per_class_recall": [
+          0.8621495327102804,
+          0.8355855855855856
+        ],
+        "confusion_matrix": [
+          [
+            369,
+            59
+          ],
+          [
+            73,
+            371
+          ]
+        ],
+        "roc_auc": 0.9286909573124476,
+        "average_precision": 0.9360110101467352
+      }
+    },
+    {
+      "method": "ablation_gates_only",
+      "val_acc": 79.35779816513761,
+      "actual_sparsity": 0.94921875,
+      "target_sparsity": 0.85,
+      "mask_kept": 39,
+      "mask_total": 768,
+      "train_stats": {
+        "best_val_acc": 79.35779816513761,
+        "steps": 4210.0
+      },
+      "mi_proxy_abs_entropy_gap": 0.033431769985664606,
+      "metrics": {
+        "accuracy": 79.35779816513761,
+        "balanced_accuracy": 79.34242653868822,
+        "f1_macro": 0.7934693361965516,
+        "f1_weighted": 0.7935562525604112,
+        "precision_macro": 0.7935478436657681,
+        "precision_weighted": 0.7935679356561735,
+        "recall_macro": 0.7934242653868822,
+        "recall_weighted": 0.7935779816513762,
+        "mcc": 0.5869720960438627,
+        "num_classes": 2,
+        "num_samples": 872,
+        "per_class_f1": [
+          0.7887323943661972,
+          0.7982062780269059
+        ],
+        "per_class_precision": [
+          0.7924528301886793,
+          0.7946428571428571
+        ],
+        "per_class_recall": [
+          0.7850467289719626,
+          0.8018018018018018
+        ],
+        "confusion_matrix": [
+          [
+            336,
+            92
+          ],
+          [
+            88,
+            356
+          ]
+        ],
+        "roc_auc": 0.8778889871179547,
+        "average_precision": 0.8923092864862139
+      }
+    }
+  ]
+}

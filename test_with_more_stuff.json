@@ -1,0 +1,59 @@
+[
+  {
+    "target_sparsity": 0.3,
+    "actual_sparsity": 0.296875,
+    "val_acc": 86.35321100917432,
+    "mi_proxy_abs_entropy_gap": 0.03401223216995897,
+    "mask_kept": 45,
+    "mask_total": 64,
+    "train_stats": {
+      "best_val_acc": 86.35321100917432,
+      "steps": 2105.0
+    },
+    "config": {
+      "use_projection": false,
+      "sparsity_lambda": 10.0,
+      "sparsity_schedule": "fixed",
+      "sparsity_loss_type": "quadratic",
+      "init_at_target": false
+    }
+  },
+  {
+    "target_sparsity": 0.5,
+    "actual_sparsity": 0.390625,
+    "val_acc": 86.0091743119266,
+    "mi_proxy_abs_entropy_gap": 0.03953592350796839,
+    "mask_kept": 39,
+    "mask_total": 64,
+    "train_stats": {
+      "best_val_acc": 86.0091743119266,
+      "steps": 2105.0
+    },
+    "config": {
+      "use_projection": false,
+      "sparsity_lambda": 10.0,
+      "sparsity_schedule": "fixed",
+      "sparsity_loss_type": "quadratic",
+      "init_at_target": false
+    }
+  },
+  {
+    "target_sparsity": 0.7,
+    "actual_sparsity": 0.765625,
+    "val_acc": 82.33944954128441,
+    "mi_proxy_abs_entropy_gap": 0.041717376240662185,
+    "mask_kept": 15,
+    "mask_total": 64,
+    "train_stats": {
+      "best_val_acc": 82.33944954128441,
+      "steps": 2105.0
+    },
+    "config": {
+      "use_projection": false,
+      "sparsity_lambda": 10.0,
+      "sparsity_schedule": "fixed",
+      "sparsity_loss_type": "quadratic",
+      "init_at_target": false
+    }
+  }
+]

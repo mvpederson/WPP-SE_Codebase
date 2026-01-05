@@ -1,0 +1,22 @@
+[info] Device: cuda
+[info] Model: gpt2-medium
+[info] Method: wpp_se
+
+============================================================
+Running method: wpp_se
+============================================================
+[debug] base_params: 292, gate_params: 48
+[info] total_gates=768, final_target_active=384.0, schedule=fixed, loss_type=quadratic, lambda=20.0
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+[epoch 1] val_nll: 3.1541, active_gates: 388.1/768, actual_sparsity: 49.5%
+
+============================================================
+SUMMARY
+============================================================
+Method:              wpp_se
+Val NLL:             3.1541
+Canary exposure NLL: 6.9048 (lower = more memorized)
+Canary rank exposure:6.02 (higher = more memorized)
+Actual sparsity:     45.4%
+
+[ok] wrote rq3_wpp_se_gpt2.json

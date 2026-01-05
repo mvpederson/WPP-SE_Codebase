@@ -1,0 +1,18 @@
+[info] Device: cuda
+[info] Model: EleutherAI/pythia-410m
+[info] Method: random
+
+============================================================
+Running method: random
+============================================================
+
+============================================================
+SUMMARY
+============================================================
+Method:              random
+Val NLL:             9.4221
+Canary exposure NLL: 11.0078 (lower = more memorized)
+Canary rank exposure:0.29 (higher = more memorized)
+Actual sparsity:     50.0%
+
+[ok] wrote rq3_random_pythia.json

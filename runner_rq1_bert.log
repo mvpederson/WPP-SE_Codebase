@@ -1,0 +1,107 @@
+nohup: ignoring input
+
+######################################################################
+# WPP-SE Experiment Runner
+# RQ: one
+# Model: bert
+# GPU: 0
+# Total experiments: 10
+######################################################################
+
+[1/10] Starting...
+
+======================================================================
+[05:20:24] Running: rq1_wpp_se_bert
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=0 python -u experiments_rq1_utility_sparsity.py --method wpp_se --model bert-ba...
+Log: rq1_wpp_se_bert.log
+[SUCCESS] Completed: rq1_wpp_se_bert.log
+
+[2/10] Starting...
+
+======================================================================
+[08:12:51] Running: rq1_magnitude_bert
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=0 python -u experiments_rq1_utility_sparsity.py --method magnitude --model bert...
+Log: rq1_magnitude_bert.log
+[SUCCESS] Completed: rq1_magnitude_bert.log
+
+[3/10] Starting...
+
+======================================================================
+[10:54:29] Running: rq1_random_bert
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=0 python -u experiments_rq1_utility_sparsity.py --method random --model bert-ba...
+Log: rq1_random_bert.log
+[SUCCESS] Completed: rq1_random_bert.log
+
+[4/10] Starting...
+
+======================================================================
+[13:38:17] Running: rq1_structured_bert
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=0 python -u experiments_rq1_utility_sparsity.py --method structured --model ber...
+Log: rq1_structured_bert.log
+[SUCCESS] Completed: rq1_structured_bert.log
+
+[5/10] Starting...
+
+======================================================================
+[16:21:19] Running: rq1_factorization_bert
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=0 python -u experiments_rq1_utility_sparsity.py --method factorization --model ...
+Log: rq1_factorization_bert.log
+[FAILED] Return code 1: rq1_factorization_bert.log
+
+[6/10] Starting...
+
+======================================================================
+[16:45:40] Running: rq1_distillation_bert
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=0 python -u experiments_rq1_utility_sparsity.py --method distillation --model b...
+Log: rq1_distillation_bert.log
+[SUCCESS] Completed: rq1_distillation_bert.log
+
+[7/10] Starting...
+
+======================================================================
+[18:17:49] Running: rq1_ablation_gates_only_bert
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=0 python -u experiments_rq1_utility_sparsity.py --method ablation_gates_only --...
+Log: rq1_ablation_gates_only_bert.log
+[SUCCESS] Completed: rq1_ablation_gates_only_bert.log
+
+[8/10] Starting...
+
+======================================================================
+[20:10:57] Running: rq1_ablation_projection_only_bert
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=0 python -u experiments_rq1_utility_sparsity.py --method ablation_projection_on...
+Log: rq1_ablation_projection_only_bert.log
+[SUCCESS] Completed: rq1_ablation_projection_only_bert.log
+
+[9/10] Starting...
+
+======================================================================
+[20:27:08] Running: rq1_ablation_random_gates_bert
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=0 python -u experiments_rq1_utility_sparsity.py --method ablation_random_gates ...
+Log: rq1_ablation_random_gates_bert.log
+[SUCCESS] Completed: rq1_ablation_random_gates_bert.log
+
+[10/10] Starting...
+
+======================================================================
+[20:48:02] Running: rq1_ablation_no_privacy_bert
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=0 python -u experiments_rq1_utility_sparsity.py --method ablation_no_privacy --...
+Log: rq1_ablation_no_privacy_bert.log
+[SUCCESS] Completed: rq1_ablation_no_privacy_bert.log
+
+######################################################################
+# COMPLETED
+# Success: 9/10
+# Failed: 1/10
+# Duration: 15:43:39.712751
+######################################################################
+####

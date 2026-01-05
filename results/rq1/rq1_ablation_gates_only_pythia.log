@@ -1,0 +1,102 @@
+
+============================================================
+Method: ablation_gates_only, target_sparsity: 0.1
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[Ablation] Gates Only (no projection)
+[debug] base_params: 292, gate_params: 48
+[info] total_gates=768, final_target_active=691.2, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.1800, sparsity_loss=0.001619, weighted=0.032377, l0=722.1, target=691.2
+  [step 1000] loss=0.5611, sparsity_loss=0.001372, weighted=0.027432, l0=719.6, target=691.2
+  [step 1500] loss=0.6366, sparsity_loss=0.000668, weighted=0.013363, l0=711.1, target=691.2
+  [step 2000] loss=0.2622, sparsity_loss=0.000136, weighted=0.002721, l0=700.2, target=691.2
+  [step 2500] loss=0.2731, sparsity_loss=0.000020, weighted=0.000399, l0=694.6, target=691.2
+  [step 3000] loss=0.4546, sparsity_loss=0.000005, weighted=0.000097, l0=692.9, target=691.2
+  [step 3500] loss=0.5812, sparsity_loss=0.000002, weighted=0.000032, l0=692.2, target=691.2
+  [step 4000] loss=0.0354, sparsity_loss=0.000000, weighted=0.000000, l0=691.3, target=691.2
+[epoch 1] val_acc: 86.47%, active_gates: 691.4/768, actual_sparsity: 10.0%
+[RESULT] target=10%, acc=86.47%
+
+============================================================
+Method: ablation_gates_only, target_sparsity: 0.3
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[Ablation] Gates Only (no projection)
+[debug] base_params: 292, gate_params: 48
+[info] total_gates=768, final_target_active=537.6, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.1323, sparsity_loss=0.000484, weighted=0.009689, l0=554.5, target=537.6
+  [step 1000] loss=0.5653, sparsity_loss=0.000147, weighted=0.002945, l0=546.9, target=537.6
+  [step 1500] loss=0.4575, sparsity_loss=0.000036, weighted=0.000717, l0=542.2, target=537.6
+  [step 2000] loss=0.0559, sparsity_loss=0.000012, weighted=0.000243, l0=540.3, target=537.6
+  [step 2500] loss=0.2786, sparsity_loss=0.000003, weighted=0.000067, l0=539.0, target=537.6
+  [step 3000] loss=0.4099, sparsity_loss=0.000002, weighted=0.000030, l0=538.5, target=537.6
+  [step 3500] loss=0.4198, sparsity_loss=0.000000, weighted=0.000009, l0=537.1, target=537.6
+  [step 4000] loss=0.0339, sparsity_loss=0.000004, weighted=0.000082, l0=536.0, target=537.6
+[epoch 1] val_acc: 87.50%, active_gates: 537.8/768, actual_sparsity: 30.0%
+[RESULT] target=30%, acc=87.50%
+
+============================================================
+Method: ablation_gates_only, target_sparsity: 0.5
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[Ablation] Gates Only (no projection)
+[debug] base_params: 292, gate_params: 48
+[info] total_gates=768, final_target_active=384.0, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.0830, sparsity_loss=0.000017, weighted=0.000342, l0=387.2, target=384.0
+  [step 1000] loss=0.7608, sparsity_loss=0.000001, weighted=0.000013, l0=383.4, target=384.0
+  [step 1500] loss=0.5269, sparsity_loss=0.000007, weighted=0.000136, l0=382.0, target=384.0
+  [step 2000] loss=0.1533, sparsity_loss=0.000007, weighted=0.000131, l0=382.0, target=384.0
+  [step 2500] loss=0.4912, sparsity_loss=0.000010, weighted=0.000209, l0=381.5, target=384.0
+  [step 3000] loss=0.1812, sparsity_loss=0.000007, weighted=0.000148, l0=381.9, target=384.0
+  [step 3500] loss=0.7838, sparsity_loss=0.000010, weighted=0.000200, l0=381.6, target=384.0
+  [step 4000] loss=0.0469, sparsity_loss=0.000024, weighted=0.000476, l0=380.3, target=384.0
+[epoch 1] val_acc: 88.42%, active_gates: 380.6/768, actual_sparsity: 50.4%
+[RESULT] target=50%, acc=88.42%
+
+============================================================
+Method: ablation_gates_only, target_sparsity: 0.7
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[Ablation] Gates Only (no projection)
+[debug] base_params: 292, gate_params: 48
+[info] total_gates=768, final_target_active=230.4, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.2266, sparsity_loss=0.000338, weighted=0.006768, l0=216.3, target=230.4
+  [step 1000] loss=0.6536, sparsity_loss=0.000717, weighted=0.014338, l0=209.8, target=230.4
+  [step 1500] loss=0.5420, sparsity_loss=0.000716, weighted=0.014316, l0=209.9, target=230.4
+  [step 2000] loss=0.1442, sparsity_loss=0.000477, weighted=0.009546, l0=213.6, target=230.4
+  [step 2500] loss=0.2020, sparsity_loss=0.000316, weighted=0.006317, l0=216.8, target=230.4
+  [step 3000] loss=0.1141, sparsity_loss=0.000276, weighted=0.005520, l0=217.6, target=230.4
+  [step 3500] loss=0.9890, sparsity_loss=0.000250, weighted=0.005008, l0=218.2, target=230.4
+  [step 4000] loss=0.2102, sparsity_loss=0.000344, weighted=0.006885, l0=216.2, target=230.4
+[epoch 1] val_acc: 84.86%, active_gates: 218.0/768, actual_sparsity: 71.6%
+[RESULT] target=70%, acc=84.86%
+
+============================================================
+Method: ablation_gates_only, target_sparsity: 0.85
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[Ablation] Gates Only (no projection)
+[debug] base_params: 292, gate_params: 48
+[info] total_gates=768, final_target_active=115.2, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.1242, sparsity_loss=0.000201, weighted=0.004028, l0=104.3, target=115.2
+  [step 1000] loss=0.5107, sparsity_loss=0.001242, weighted=0.024839, l0=88.1, target=115.2
+  [step 1500] loss=0.4650, sparsity_loss=0.002857, weighted=0.057139, l0=74.2, target=115.2
+  [step 2000] loss=0.1530, sparsity_loss=0.004494, weighted=0.089885, l0=63.7, target=115.2
+  [step 2500] loss=0.3558, sparsity_loss=0.005465, weighted=0.109304, l0=58.4, target=115.2
+  [step 3000] loss=0.1545, sparsity_loss=0.007389, weighted=0.147776, l0=49.2, target=115.2
+  [step 3500] loss=0.4810, sparsity_loss=0.008317, weighted=0.166335, l0=45.2, target=115.2
+  [step 4000] loss=0.1980, sparsity_loss=0.007769, weighted=0.155387, l0=47.5, target=115.2
+[epoch 1] val_acc: 79.36%, active_gates: 51.3/768, actual_sparsity: 93.3%
+[RESULT] target=85%, acc=79.36%
+
+[ok] wrote rq1_ablation_gates_only_pythia.json

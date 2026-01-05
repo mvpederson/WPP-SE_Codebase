@@ -1,0 +1,26 @@
+[info] Device: cuda
+[info] Model: EleutherAI/pythia-410m
+[info] Dataset: blog_authorship_prepared
+[info] Method: magnitude
+[info] Loaded dataset from disk: blog_authorship_prepared
+[info] Train size: 50000, Test size: 5000
+Map:   0%|          | 0/5000 [00:00<?, ? examples/s]Map:  20%|██        | 1000/5000 [00:00<00:00, 6247.57 examples/s]Map:  40%|████      | 2000/5000 [00:00<00:00, 7799.44 examples/s]Map:  60%|██████    | 3000/5000 [00:00<00:00, 8404.35 examples/s]Map:  80%|████████  | 4000/5000 [00:00<00:00, 7583.33 examples/s]Map: 100%|██████████| 5000/5000 [00:00<00:00, 7944.67 examples/s]Map: 100%|██████████| 5000/5000 [00:00<00:00, 7677.95 examples/s]
+
+============================================================
+Running method: magnitude
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[info] Evaluating attribute inference attack...
+[result] Probe accuracy: 61.86%
+
+[ok] Results saved to rq2_magnitude_pythia_gender.json
+
+============================================================
+SUMMARY
+============================================================
+Method:                magnitude
+Task accuracy:         38.56%
+Probe accuracy:        61.86% (lower = better privacy)
+Final sparsity:        50.0%

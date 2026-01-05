@@ -1,0 +1,102 @@
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+============================================================
+Method: ablation_gates_only, target_sparsity: 0.1
+============================================================
+
+[Ablation] Gates Only (no projection)
+[debug] base_params: 201, gate_params: 24
+[info] total_gates=288, final_target_active=259.2, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.2238, sparsity_loss=0.002023, weighted=0.040451, l0=272.2, target=259.2
+  [step 1000] loss=0.4251, sparsity_loss=0.001966, weighted=0.039330, l0=272.0, target=259.2
+  [step 1500] loss=0.4980, sparsity_loss=0.001527, weighted=0.030531, l0=270.5, target=259.2
+  [step 2000] loss=0.1063, sparsity_loss=0.001069, weighted=0.021383, l0=268.6, target=259.2
+  [step 2500] loss=0.1303, sparsity_loss=0.000273, weighted=0.005453, l0=264.0, target=259.2
+  [step 3000] loss=0.3030, sparsity_loss=0.000000, weighted=0.000000, l0=259.2, target=259.2
+  [step 3500] loss=0.7956, sparsity_loss=0.000079, weighted=0.001575, l0=256.6, target=259.2
+  [step 4000] loss=0.1827, sparsity_loss=0.000147, weighted=0.002948, l0=255.7, target=259.2
+[epoch 1] val_acc: 91.74%, active_gates: 256.2/288, actual_sparsity: 11.0%
+[RESULT] target=10%, acc=91.74%
+
+============================================================
+Method: ablation_gates_only, target_sparsity: 0.3
+============================================================
+
+[Ablation] Gates Only (no projection)
+[debug] base_params: 201, gate_params: 24
+[info] total_gates=288, final_target_active=201.6, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.0532, sparsity_loss=0.000838, weighted=0.016750, l0=209.9, target=201.6
+  [step 1000] loss=0.4853, sparsity_loss=0.000662, weighted=0.013246, l0=209.0, target=201.6
+  [step 1500] loss=0.4901, sparsity_loss=0.000344, weighted=0.006885, l0=206.9, target=201.6
+  [step 2000] loss=0.0861, sparsity_loss=0.000131, weighted=0.002626, l0=204.9, target=201.6
+  [step 2500] loss=0.2727, sparsity_loss=0.000020, weighted=0.000397, l0=202.9, target=201.6
+  [step 3000] loss=0.2656, sparsity_loss=0.000018, weighted=0.000370, l0=202.8, target=201.6
+  [step 3500] loss=0.2759, sparsity_loss=0.000033, weighted=0.000653, l0=203.2, target=201.6
+  [step 4000] loss=0.2200, sparsity_loss=0.000043, weighted=0.000851, l0=203.5, target=201.6
+[epoch 1] val_acc: 90.48%, active_gates: 203.3/288, actual_sparsity: 29.4%
+[RESULT] target=30%, acc=90.48%
+
+============================================================
+Method: ablation_gates_only, target_sparsity: 0.5
+============================================================
+
+[Ablation] Gates Only (no projection)
+[debug] base_params: 201, gate_params: 24
+[info] total_gates=288, final_target_active=144.0, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.3769, sparsity_loss=0.000011, weighted=0.000214, l0=144.9, target=144.0
+  [step 1000] loss=0.6124, sparsity_loss=0.000000, weighted=0.000008, l0=143.8, target=144.0
+  [step 1500] loss=0.5161, sparsity_loss=0.000002, weighted=0.000044, l0=143.6, target=144.0
+  [step 2000] loss=0.4217, sparsity_loss=0.000001, weighted=0.000016, l0=143.7, target=144.0
+  [step 2500] loss=0.1425, sparsity_loss=0.000004, weighted=0.000076, l0=143.4, target=144.0
+  [step 3000] loss=0.3211, sparsity_loss=0.000004, weighted=0.000085, l0=143.4, target=144.0
+  [step 3500] loss=0.5387, sparsity_loss=0.000000, weighted=0.000007, l0=144.2, target=144.0
+  [step 4000] loss=0.2516, sparsity_loss=0.000000, weighted=0.000005, l0=143.9, target=144.0
+[epoch 1] val_acc: 78.78%, active_gates: 144.0/288, actual_sparsity: 50.0%
+[RESULT] target=50%, acc=78.78%
+
+============================================================
+Method: ablation_gates_only, target_sparsity: 0.7
+============================================================
+
+[Ablation] Gates Only (no projection)
+[debug] base_params: 201, gate_params: 24
+[info] total_gates=288, final_target_active=86.4, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.2859, sparsity_loss=0.000039, weighted=0.000786, l0=84.6, target=86.4
+  [step 1000] loss=0.4378, sparsity_loss=0.000312, weighted=0.006236, l0=81.3, target=86.4
+  [step 1500] loss=0.5354, sparsity_loss=0.000288, weighted=0.005759, l0=81.5, target=86.4
+  [step 2000] loss=0.4743, sparsity_loss=0.000246, weighted=0.004916, l0=81.9, target=86.4
+  [step 2500] loss=0.3561, sparsity_loss=0.000144, weighted=0.002888, l0=82.9, target=86.4
+  [step 3000] loss=0.5948, sparsity_loss=0.000081, weighted=0.001617, l0=83.8, target=86.4
+  [step 3500] loss=0.4554, sparsity_loss=0.000039, weighted=0.000789, l0=84.6, target=86.4
+  [step 4000] loss=0.5688, sparsity_loss=0.000013, weighted=0.000254, l0=85.4, target=86.4
+[epoch 1] val_acc: 76.61%, active_gates: 85.7/288, actual_sparsity: 70.3%
+[RESULT] target=70%, acc=76.61%
+
+============================================================
+Method: ablation_gates_only, target_sparsity: 0.85
+============================================================
+
+[Ablation] Gates Only (no projection)
+[debug] base_params: 201, gate_params: 24
+[info] total_gates=288, final_target_active=43.2, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.4336, sparsity_loss=0.000211, weighted=0.004214, l0=39.0, target=43.2
+  [step 1000] loss=0.5589, sparsity_loss=0.000972, weighted=0.019449, l0=34.2, target=43.2
+  [step 1500] loss=0.7801, sparsity_loss=0.002105, weighted=0.042096, l0=30.0, target=43.2
+  [step 2000] loss=0.5033, sparsity_loss=0.003258, weighted=0.065166, l0=26.8, target=43.2
+  [step 2500] loss=0.4467, sparsity_loss=0.003368, weighted=0.067367, l0=26.5, target=43.2
+  [step 3000] loss=0.2777, sparsity_loss=0.002327, weighted=0.046547, l0=29.3, target=43.2
+  [step 3500] loss=0.3782, sparsity_loss=0.001121, weighted=0.022416, l0=33.6, target=43.2
+  [step 4000] loss=0.6452, sparsity_loss=0.000207, weighted=0.004136, l0=39.1, target=43.2
+[epoch 1] val_acc: 50.92%, active_gates: 41.3/288, actual_sparsity: 85.6%
+[RESULT] target=85%, acc=50.92%
+
+[ok] wrote results/rq1/rq1_ablation_gates_only_bert.json

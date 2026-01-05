@@ -1,0 +1,144 @@
+{
+  "model": "bert-base-uncased",
+  "target_sparsity": 0.5,
+  "timestamp": "2025-12-30T03:27:25.000236",
+  "baseline": {
+    "classification": {
+      "accuracy": 50.91743119266055,
+      "balanced_accuracy": 50.28205775869328,
+      "f1_macro": 0.4381680124765913,
+      "f1_weighted": 0.44183285373852743,
+      "precision_macro": 0.505420054200542,
+      "precision_weighted": 0.5055195047363317,
+      "recall_macro": 0.5028205775869328,
+      "recall_weighted": 0.5091743119266054,
+      "mcc": 0.007819893451450437,
+      "num_classes": 2,
+      "num_samples": 872,
+      "per_class_f1": [
+        0.2384341637010676,
+        0.637901861252115
+      ],
+      "per_class_precision": [
+        0.5,
+        0.510840108401084
+      ],
+      "per_class_recall": [
+        0.15654205607476634,
+        0.8490990990990991
+      ],
+      "confusion_matrix": [
+        [
+          67,
+          361
+        ],
+        [
+          67,
+          377
+        ]
+      ],
+      "roc_auc": 0.5436636987454746,
+      "average_precision": 0.5500362106476823
+    },
+    "generation": {
+      "note": "BERT cannot generate"
+    }
+  },
+  "masked_no_finetune": {
+    "classification": {
+      "accuracy": 50.91743119266055,
+      "balanced_accuracy": 50.0,
+      "f1_macro": 0.33738601823708203,
+      "f1_weighted": 0.3435765873790468,
+      "precision_macro": 0.2545871559633027,
+      "precision_weighted": 0.2592584799259321,
+      "recall_macro": 0.5,
+      "recall_weighted": 0.5091743119266054,
+      "mcc": 0.0,
+      "num_classes": 2,
+      "num_samples": 872,
+      "per_class_f1": [
+        0.0,
+        0.6747720364741641
+      ],
+      "per_class_precision": [
+        0.0,
+        0.5091743119266054
+      ],
+      "per_class_recall": [
+        0.0,
+        1.0
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          428
+        ],
+        [
+          0,
+          444
+        ]
+      ],
+      "roc_auc": 0.4391681401027205,
+      "average_precision": 0.4729084659339471
+    },
+    "generation": {
+      "note": "BERT cannot generate"
+    },
+    "sparsity_stats": {
+      "total_gates": 288,
+      "pruned_gates": 139,
+      "sparsity": 0.4826388888888889
+    }
+  },
+  "masked_with_finetune": {
+    "classification": {
+      "accuracy": 90.48165137614679,
+      "balanced_accuracy": 90.46792119222026,
+      "f1_macro": 0.9047612781484926,
+      "f1_weighted": 0.9048033624250451,
+      "precision_macro": 0.9049029363913503,
+      "precision_weighted": 0.9048497532344995,
+      "recall_macro": 0.9046792119222026,
+      "recall_weighted": 0.9048165137614679,
+      "mcc": 0.8095821174009153,
+      "num_classes": 2,
+      "num_samples": 872,
+      "per_class_f1": [
+        0.9024676850763806,
+        0.9070548712206046
+      ],
+      "per_class_precision": [
+        0.9078014184397163,
+        0.9020044543429844
+      ],
+      "per_class_recall": [
+        0.897196261682243,
+        0.9121621621621622
+      ],
+      "confusion_matrix": [
+        [
+          384,
+          44
+        ],
+        [
+          39,
+          405
+        ]
+      ],
+      "roc_auc": 0.9617222362549455,
+      "average_precision": 0.9652726320599964
+    },
+    "generation": {
+      "note": "BERT cannot generate"
+    },
+    "finetune_stats": {
+      "train_losses": [
+        0.22437575422094652
+      ],
+      "val_accs": [
+        90.48165137614679
+      ]
+    }
+  }
+}

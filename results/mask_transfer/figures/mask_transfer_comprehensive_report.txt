@@ -1,0 +1,125 @@
+========================================================================================================================
+MASK TRANSFER EXPERIMENTS: COMPREHENSIVE REPORT
+========================================================================================================================
+Generated: 2026-01-01 10:59:10
+
+RESEARCH QUESTION:
+------------------------------------------------------------
+  Do WPP-SE's learned masks identify:
+  1. Inherently important components (work without retraining)?
+  2. Components that can be retrained to recover performance?
+
+CONDITIONS TESTED:
+------------------------------------------------------------
+  Baseline:            Fresh model, no mask (random ~50% accuracy)
+  Mask Only:           Fresh model + mask applied, no training
+  Mask + Fine-tune:    Fresh model + mask + fine-tuning
+
+
+========================================================================================================================
+BASIC MASK TRANSFER RESULTS
+========================================================================================================================
+
+################################################################################
+# MODEL: GPT-2 MEDIUM
+################################################################################
+
+Sparsity            Baseline       Mask Only         Mask+FT    Δ(Mask-Base)      Δ(FT-Mask)
+------------------------------------------------------------------------------------------
+        30%           49.2%           49.1%           93.6%           -0.1%          +44.5%
+        50%           49.2%           49.1%           92.5%           -0.1%          +43.5%
+        70%           49.2%           49.1%           82.9%           -0.1%          +33.8%
+
+################################################################################
+# MODEL: BERT-BASE
+################################################################################
+
+Sparsity            Baseline       Mask Only         Mask+FT    Δ(Mask-Base)      Δ(FT-Mask)
+------------------------------------------------------------------------------------------
+        30%           49.1%           54.9%           90.8%           +5.8%          +35.9%
+        50%           50.9%           50.9%           90.5%           +0.0%          +39.6%
+        70%           49.1%           49.1%           83.5%           +0.0%          +34.4%
+
+################################################################################
+# MODEL: PYTHIA-410M
+################################################################################
+
+Sparsity            Baseline       Mask Only         Mask+FT    Δ(Mask-Base)      Δ(FT-Mask)
+------------------------------------------------------------------------------------------
+        30%           52.1%           51.0%           88.5%           -1.0%          +37.5%
+        50%           52.1%           51.7%           86.4%           -0.3%          +34.6%
+        70%           52.1%           50.6%           82.2%           -1.5%          +31.7%
+
+
+========================================================================================================================
+KEY FINDINGS
+========================================================================================================================
+
+GPT-2 MEDIUM
+------------------------------------------------------------
+
+  1. INHERENT IMPORTANCE (Mask Only vs Baseline):
+     ~ WPP-SE masks have minimal effect (-0.1%)
+       → No significant inherent importance signal
+
+  2. RECOVERABILITY (Mask+FT vs Mask Only):
+     Fine-tuning improves accuracy by +40.6% on average
+     → Masked components CAN be effectively retrained
+
+  3. FINAL PERFORMANCE:
+     Average accuracy after mask + fine-tune: 89.7%
+
+BERT-BASE
+------------------------------------------------------------
+
+  1. INHERENT IMPORTANCE (Mask Only vs Baseline):
+     ✓ WPP-SE masks provide +1.9% improvement on average
+       → Masks identify inherently important components
+
+  2. RECOVERABILITY (Mask+FT vs Mask Only):
+     Fine-tuning improves accuracy by +36.6% on average
+     → Masked components CAN be effectively retrained
+
+  3. FINAL PERFORMANCE:
+     Average accuracy after mask + fine-tune: 88.3%
+
+PYTHIA-410M
+------------------------------------------------------------
+
+  1. INHERENT IMPORTANCE (Mask Only vs Baseline):
+     ~ WPP-SE masks have minimal effect (-1.0%)
+       → No significant inherent importance signal
+
+  2. RECOVERABILITY (Mask+FT vs Mask Only):
+     Fine-tuning improves accuracy by +34.6% on average
+     → Masked components CAN be effectively retrained
+
+  3. FINAL PERFORMANCE:
+     Average accuracy after mask + fine-tune: 85.7%
+
+
+========================================================================================================================
+CONCLUSIONS
+========================================================================================================================
+
+  Based on the mask transfer experiments:
+
+  1. If Mask Only >> Baseline:
+     WPP-SE identifies genuinely important components that provide value
+     even without task-specific training.
+
+  2. If Mask Only ≈ Baseline but Mask+FT >> Mask Only:
+     WPP-SE identifies components that are easy to retrain, but don't
+     have inherent importance.
+
+  3. If WPP-SE >> Random masks:
+     Learned gating provides value over random selection.
+
+  4. If WPP-SE ≈ Magnitude masks:
+     Weight magnitude is a sufficient heuristic; learned gating may
+     not provide significant additional benefit.
+
+
+========================================================================================================================
+END OF REPORT
+========================================================================================================================

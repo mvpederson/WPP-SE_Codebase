@@ -1,0 +1,47 @@
+
+============================================================
+Method: ablation_random_gates, target_sparsity: 0.1
+============================================================
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[Ablation] Random Gates (sparsity=0.1)
+[RESULT] target=10%, acc=50.92%
+
+============================================================
+Method: ablation_random_gates, target_sparsity: 0.3
+============================================================
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[Ablation] Random Gates (sparsity=0.3)
+[RESULT] target=30%, acc=48.97%
+
+============================================================
+Method: ablation_random_gates, target_sparsity: 0.5
+============================================================
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[Ablation] Random Gates (sparsity=0.5)
+[RESULT] target=50%, acc=50.23%
+
+============================================================
+Method: ablation_random_gates, target_sparsity: 0.7
+============================================================
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[Ablation] Random Gates (sparsity=0.7)
+[RESULT] target=70%, acc=48.17%
+
+============================================================
+Method: ablation_random_gates, target_sparsity: 0.85
+============================================================
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[Ablation] Random Gates (sparsity=0.85)
+[RESULT] target=85%, acc=48.62%
+
+[ok] wrote rq1_ablation_random_gates_gpt2.json

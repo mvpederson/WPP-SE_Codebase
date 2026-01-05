@@ -1,0 +1,26 @@
+[info] Device: cuda
+[info] Model: EleutherAI/pythia-410m
+[info] Dataset: blog_authorship_age_prepared
+[info] Method: ablation_projection_only
+[info] Loaded dataset from disk: blog_authorship_age_prepared
+[info] Train size: 50000, Test size: 5000
+
+============================================================
+Running method: ablation_projection_only
+============================================================
+Some weights of GPTNeoXForSequenceClassification were not initialized from the model checkpoint at EleutherAI/pythia-410m and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[info] Building sensitive basis for projection...
+
+[info] Evaluating attribute inference attack...
+[result] Probe accuracy: 38.44%
+
+[ok] Results saved to rq2_ablation_projection_only_pythia_age.json
+
+============================================================
+SUMMARY
+============================================================
+Method:                ablation_projection_only
+Task accuracy:         40.30%
+Probe accuracy:        38.44% (lower = better privacy)
+Final sparsity:        0.0%

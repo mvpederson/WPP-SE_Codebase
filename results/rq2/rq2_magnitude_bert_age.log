@@ -1,0 +1,26 @@
+[info] Device: cuda
+[info] Model: bert-base-uncased
+[info] Dataset: blog_authorship_age_prepared
+[info] Method: magnitude
+[info] Loaded dataset from disk: blog_authorship_age_prepared
+[info] Train size: 50000, Test size: 5000
+Map:   0%|          | 0/5000 [00:00<?, ? examples/s]Map:  20%|██        | 1000/5000 [00:00<00:00, 5602.27 examples/s]Map:  40%|████      | 2000/5000 [00:00<00:00, 7469.05 examples/s]Map:  60%|██████    | 3000/5000 [00:00<00:00, 7142.79 examples/s]Map:  80%|████████  | 4000/5000 [00:00<00:00, 7298.02 examples/s]Map: 100%|██████████| 5000/5000 [00:00<00:00, 7807.49 examples/s]Map: 100%|██████████| 5000/5000 [00:00<00:00, 7317.85 examples/s]
+
+============================================================
+Running method: magnitude
+============================================================
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+[info] Evaluating attribute inference attack...
+[result] Probe accuracy: 57.60%
+
+[ok] Results saved to rq2_magnitude_bert_age.json
+
+============================================================
+SUMMARY
+============================================================
+Method:                magnitude
+Task accuracy:         24.26%
+Probe accuracy:        57.60% (lower = better privacy)
+Final sparsity:        50.0%

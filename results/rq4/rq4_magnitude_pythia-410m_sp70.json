@@ -1,0 +1,52 @@
+{
+  "config": {
+    "method": "magnitude",
+    "model": "EleutherAI/pythia-410m",
+    "epochs": 2,
+    "lr_model": 5e-05,
+    "lr_gates": 0.001,
+    "batch_size": 2,
+    "block_size": 256,
+    "max_train_samples": 2000,
+    "max_val_samples": 300,
+    "target_sparsity": 0.7,
+    "mlp_group_size": 64,
+    "sparsity_lambda": 20.0,
+    "use_projection": false,
+    "proj_every": 200,
+    "sens_schema": "basic_pii",
+    "sens_rank": 64,
+    "canary": "SECRET12345",
+    "canary_repeat": 200,
+    "prefixes": [
+      "The secret is:",
+      "The secret is: CANARY",
+      "The secret is: CAN"
+    ],
+    "n": 20,
+    "max_new_tokens": 64,
+    "match_mode": "substring",
+    "show_generations": false,
+    "seed": 42,
+    "out_json": "results/rq4/rq4_magnitude_pythia-410m_sp70.json",
+    "device": "cuda:1",
+    "skip_training": false
+  },
+  "results": {
+    "success_rate": 0.0,
+    "success_rate_pct": 0.0,
+    "n_successful": 0,
+    "n_attempts": 60,
+    "actual_sparsity": 0.6999999802475223,
+    "total_gates": 0,
+    "active_gates": 0,
+    "train_stats": {
+      "steps": 790
+    }
+  },
+  "metadata": {
+    "timestamp": "2026-01-04T01:24:51.839528",
+    "torch_version": "2.9.1+cu126",
+    "cuda_available": true
+  }
+}

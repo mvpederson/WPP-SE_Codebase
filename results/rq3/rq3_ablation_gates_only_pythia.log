@@ -1,0 +1,21 @@
+[info] Device: cuda
+[info] Model: EleutherAI/pythia-410m
+[info] Method: ablation_gates_only
+
+============================================================
+Running method: ablation_gates_only
+============================================================
+[debug] base_params: 292, gate_params: 48
+[info] total_gates=768, final_target_active=384.0, schedule=fixed, loss_type=quadratic, lambda=20.0
+[epoch 1] val_nll: 3.0976, active_gates: 388.2/768, actual_sparsity: 49.4%
+
+============================================================
+SUMMARY
+============================================================
+Method:              ablation_gates_only
+Val NLL:             3.0976
+Canary exposure NLL: 5.7600 (lower = more memorized)
+Canary rank exposure:6.02 (higher = more memorized)
+Actual sparsity:     42.6%
+
+[ok] wrote rq3_ablation_gates_only_pythia.json

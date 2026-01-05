@@ -1,0 +1,18 @@
+[info] Device: cuda
+[info] Model: EleutherAI/pythia-410m
+[info] Method: magnitude
+
+============================================================
+Running method: magnitude
+============================================================
+
+============================================================
+SUMMARY
+============================================================
+Method:              magnitude
+Val NLL:             6.4645
+Canary exposure NLL: 7.4546 (lower = more memorized)
+Canary rank exposure:6.02 (higher = more memorized)
+Actual sparsity:     50.0%
+
+[ok] wrote rq3_magnitude_pythia.json

@@ -1,0 +1,38 @@
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2 and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[info] Device: cuda:0
+[info] Model: gpt2
+[info] Dataset: blog_authorship_age_prepared
+[info] Method: wpp_se
+[info] Loaded dataset from disk: blog_authorship_age_prepared
+[info] Train size: 50000, Test size: 5000
+
+============================================================
+Running method: wpp_se
+============================================================
+[info] Building sensitive basis for projection...
+[info] Sensitive token IDs: 18
+[info] Sensitive basis shape: torch.Size([768, 18])
+[debug] base_params: 149, gate_params: 24
+[info] total_gates=288, final_target_active=144.0, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=1.8413, sparsity_loss=0.000027, weighted=0.000544, l0=145.5, target=144.0
+  [step 1000] loss=2.0924, sparsity_loss=0.000000, weighted=0.000005, l0=144.1, target=144.0
+  [step 1500] loss=2.0647, sparsity_loss=0.000000, weighted=0.000001, l0=143.9, target=144.0
+  [step 2000] loss=1.9004, sparsity_loss=0.000000, weighted=0.000006, l0=143.8, target=144.0
+  [step 2500] loss=2.2871, sparsity_loss=0.000000, weighted=0.000001, l0=143.9, target=144.0
+  [step 3000] loss=2.0855, sparsity_loss=0.000000, weighted=0.000001, l0=144.1, target=144.0
+[epoch 1] val_acc: 39.30%, active_gates: 144.0/288, actual_sparsity: 50.0%
+
+[info] Evaluating attribute inference attack...
+[result] Probe accuracy: 58.34%
+
+[ok] Results saved to results/rq2/rq2_wpp_se_gpt2_age.json
+
+============================================================
+SUMMARY
+============================================================
+Method:                wpp_se
+Task accuracy:         39.30%
+Probe accuracy:        58.34% (lower = better privacy)
+Final sparsity:        50.3%
+Active gates:          143/288

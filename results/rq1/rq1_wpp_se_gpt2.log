@@ -1,0 +1,94 @@
+Map:   0%|          | 0/67349 [00:00<?, ? examples/s]Map:   3%|▎         | 2000/67349 [00:00<00:03, 16702.59 examples/s]Map:   6%|▌         | 4000/67349 [00:00<00:04, 15303.20 examples/s]Map:  12%|█▏        | 8000/67349 [00:00<00:03, 19536.68 examples/s]Map:  15%|█▍        | 10000/67349 [00:00<00:02, 19499.50 examples/s]Map:  21%|██        | 14000/67349 [00:00<00:02, 18191.10 examples/s]Map:  27%|██▋       | 18000/67349 [00:00<00:02, 19678.91 examples/s]Map:  30%|██▉       | 20000/67349 [00:01<00:02, 19629.30 examples/s]Map:  36%|███▌      | 24000/67349 [00:01<00:02, 20703.23 examples/s]Map:  42%|████▏     | 28000/67349 [00:01<00:01, 21157.82 examples/s]Map:  48%|████▊     | 32000/67349 [00:01<00:01, 21700.36 examples/s]Map:  53%|█████▎    | 36000/67349 [00:01<00:01, 21417.11 examples/s]Map:  59%|█████▉    | 40000/67349 [00:01<00:01, 21558.76 examples/s]Map:  64%|██████▍   | 43000/67349 [00:02<00:01, 21318.31 examples/s]Map:  68%|██████▊   | 46000/67349 [00:02<00:01, 21111.34 examples/s]Map:  74%|███████▍  | 50000/67349 [00:02<00:00, 20925.16 examples/s]Map:  80%|████████  | 54000/67349 [00:02<00:00, 21147.05 examples/s]Map:  86%|████████▌ | 58000/67349 [00:02<00:00, 19431.40 examples/s]Map:  92%|█████████▏| 62000/67349 [00:03<00:00, 20220.09 examples/s]Map:  98%|█████████▊| 66000/67349 [00:03<00:00, 20876.57 examples/s]Map: 100%|██████████| 67349/67349 [00:03<00:00, 20327.15 examples/s]
+Map:   0%|          | 0/872 [00:00<?, ? examples/s]Map: 100%|██████████| 872/872 [00:00<00:00, 20420.95 examples/s]
+
+============================================================
+Method: wpp_se, target_sparsity: 0.1
+============================================================
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 293, gate_params: 48
+[info] total_gates=768, final_target_active=691.2, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.2052, sparsity_loss=0.001800, weighted=0.036006, l0=723.8, target=691.2
+  [step 1000] loss=0.0357, sparsity_loss=0.001987, weighted=0.039741, l0=725.4, target=691.2
+  [step 1500] loss=0.6043, sparsity_loss=0.001718, weighted=0.034363, l0=723.0, target=691.2
+  [step 2000] loss=0.1267, sparsity_loss=0.000964, weighted=0.019275, l0=715.0, target=691.2
+  [step 2500] loss=0.2710, sparsity_loss=0.000272, weighted=0.005437, l0=703.9, target=691.2
+  [step 3000] loss=0.3103, sparsity_loss=0.000044, weighted=0.000872, l0=696.3, target=691.2
+  [step 3500] loss=0.2899, sparsity_loss=0.000002, weighted=0.000046, l0=692.4, target=691.2
+  [step 4000] loss=0.3504, sparsity_loss=0.000002, weighted=0.000035, l0=690.2, target=691.2
+[epoch 1] val_acc: 90.02%, active_gates: 690.4/768, actual_sparsity: 10.1%
+[RESULT] target=10%, acc=90.02%
+
+============================================================
+Method: wpp_se, target_sparsity: 0.3
+============================================================
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 293, gate_params: 48
+[info] total_gates=768, final_target_active=537.6, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.5374, sparsity_loss=0.000587, weighted=0.011740, l0=556.2, target=537.6
+  [step 1000] loss=0.6087, sparsity_loss=0.000426, weighted=0.008525, l0=553.5, target=537.6
+  [step 1500] loss=0.1886, sparsity_loss=0.000223, weighted=0.004457, l0=549.1, target=537.6
+  [step 2000] loss=0.0594, sparsity_loss=0.000106, weighted=0.002111, l0=545.5, target=537.6
+  [step 2500] loss=0.1745, sparsity_loss=0.000044, weighted=0.000878, l0=542.7, target=537.6
+  [step 3000] loss=1.4211, sparsity_loss=0.000012, weighted=0.000239, l0=540.3, target=537.6
+  [step 3500] loss=0.3134, sparsity_loss=0.000007, weighted=0.000146, l0=539.7, target=537.6
+  [step 4000] loss=0.0118, sparsity_loss=0.000001, weighted=0.000020, l0=536.8, target=537.6
+[epoch 1] val_acc: 92.32%, active_gates: 535.8/768, actual_sparsity: 30.2%
+[RESULT] target=30%, acc=92.32%
+
+============================================================
+Method: wpp_se, target_sparsity: 0.5
+============================================================
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 293, gate_params: 48
+[info] total_gates=768, final_target_active=384.0, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.0913, sparsity_loss=0.000085, weighted=0.001708, l0=391.1, target=384.0
+  [step 1000] loss=0.2068, sparsity_loss=0.000013, weighted=0.000251, l0=386.7, target=384.0
+  [step 1500] loss=0.0182, sparsity_loss=0.000000, weighted=0.000005, l0=384.4, target=384.0
+  [step 2000] loss=0.0123, sparsity_loss=0.000002, weighted=0.000047, l0=382.8, target=384.0
+  [step 2500] loss=0.0345, sparsity_loss=0.000010, weighted=0.000203, l0=381.6, target=384.0
+  [step 3000] loss=0.0841, sparsity_loss=0.000015, weighted=0.000294, l0=381.1, target=384.0
+  [step 3500] loss=0.1661, sparsity_loss=0.000024, weighted=0.000481, l0=380.2, target=384.0
+  [step 4000] loss=0.2664, sparsity_loss=0.000018, weighted=0.000364, l0=380.7, target=384.0
+[epoch 1] val_acc: 93.69%, active_gates: 381.7/768, actual_sparsity: 50.3%
+[RESULT] target=50%, acc=93.69%
+
+============================================================
+Method: wpp_se, target_sparsity: 0.7
+============================================================
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 293, gate_params: 48
+[info] total_gates=768, final_target_active=230.4, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.2504, sparsity_loss=0.000025, weighted=0.000493, l0=226.6, target=230.4
+  [step 1000] loss=0.2148, sparsity_loss=0.000416, weighted=0.008327, l0=214.7, target=230.4
+  [step 1500] loss=0.4747, sparsity_loss=0.000960, weighted=0.019207, l0=206.6, target=230.4
+  [step 2000] loss=0.0127, sparsity_loss=0.001326, weighted=0.026513, l0=202.4, target=230.4
+  [step 2500] loss=0.0605, sparsity_loss=0.001330, weighted=0.026610, l0=202.4, target=230.4
+  [step 3000] loss=0.0366, sparsity_loss=0.001308, weighted=0.026156, l0=202.6, target=230.4
+  [step 3500] loss=0.0290, sparsity_loss=0.001340, weighted=0.026793, l0=202.3, target=230.4
+  [step 4000] loss=0.1103, sparsity_loss=0.001667, weighted=0.033337, l0=199.0, target=230.4
+[epoch 1] val_acc: 92.09%, active_gates: 198.8/768, actual_sparsity: 74.1%
+[RESULT] target=70%, acc=92.09%
+
+============================================================
+Method: wpp_se, target_sparsity: 0.85
+============================================================
+Some weights of GPT2ForSequenceClassification were not initialized from the model checkpoint at gpt2-medium and are newly initialized: ['score.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[debug] base_params: 293, gate_params: 48
+[info] total_gates=768, final_target_active=115.2, schedule=fixed, loss_type=quadratic, lambda=20.0
+  [step 500] loss=0.3441, sparsity_loss=0.000194, weighted=0.003882, l0=104.5, target=115.2
+  [step 1000] loss=0.9809, sparsity_loss=0.001232, weighted=0.024636, l0=88.2, target=115.2
+  [step 1500] loss=0.3802, sparsity_loss=0.003062, weighted=0.061243, l0=72.7, target=115.2
+  [step 2000] loss=0.0493, sparsity_loss=0.005571, weighted=0.111411, l0=57.9, target=115.2
+  [step 2500] loss=0.0496, sparsity_loss=0.008426, weighted=0.168529, l0=44.7, target=115.2
+  [step 3000] loss=0.0712, sparsity_loss=0.009499, weighted=0.189982, l0=40.3, target=115.2
+  [step 3500] loss=0.1238, sparsity_loss=0.009718, weighted=0.194360, l0=39.5, target=115.2
+  [step 4000] loss=0.3316, sparsity_loss=0.009839, weighted=0.196771, l0=39.0, target=115.2
+[epoch 1] val_acc: 80.50%, active_gates: 39.8/768, actual_sparsity: 94.8%
+[RESULT] target=85%, acc=80.50%
+
+[ok] wrote rq1_wpp_se_gpt2.json

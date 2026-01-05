@@ -1,0 +1,139 @@
+nohup: ignoring input
+
+######################################################################
+# RQ2: Attribute Inference Runner
+# Model: bert
+# Attribute: gender
+# GPU: 1
+# Total experiments: 6
+######################################################################
+
+[1/6] Starting...
+
+======================================================================
+[16:03:14] Running: rq2_wpp_se_bert_gender
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=1 python -u experiments_rq2_attribute_inference.py --method wpp_se --model bert...
+Log: rq2_wpp_se_bert_gender.log
+[SUCCESS] Completed: rq2_wpp_se_bert_gender.log
+
+[2/6] Starting...
+
+======================================================================
+[16:27:56] Running: rq2_magnitude_bert_gender
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=1 python -u experiments_rq2_attribute_inference.py --method magnitude --model b...
+Log: rq2_magnitude_bert_gender.log
+[SUCCESS] Completed: rq2_magnitude_bert_gender.log
+
+[3/6] Starting...
+
+======================================================================
+[16:51:49] Running: rq2_random_bert_gender
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=1 python -u experiments_rq2_attribute_inference.py --method random --model bert...
+Log: rq2_random_bert_gender.log
+[SUCCESS] Completed: rq2_random_bert_gender.log
+
+[4/6] Starting...
+
+======================================================================
+[17:15:39] Running: rq2_dense_bert_gender
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=1 python -u experiments_rq2_attribute_inference.py --method dense --model bert-...
+Log: rq2_dense_bert_gender.log
+[SUCCESS] Completed: rq2_dense_bert_gender.log
+
+[5/6] Starting...
+
+======================================================================
+[17:39:54] Running: rq2_ablation_gates_only_bert_gender
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=1 python -u experiments_rq2_attribute_inference.py --method ablation_gates_only...
+Log: rq2_ablation_gates_only_bert_gender.log
+[SUCCESS] Completed: rq2_ablation_gates_only_bert_gender.log
+
+[6/6] Starting...
+
+======================================================================
+[18:04:19] Running: rq2_ablation_projection_only_bert_gender
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=1 python -u experiments_rq2_attribute_inference.py --method ablation_projection...
+Log: rq2_ablation_projection_only_bert_gender.log
+[SUCCESS] Completed: rq2_ablation_projection_only_bert_gender.log
+
+######################################################################
+# COMPLETED
+# Success: 6/6
+# Failed: 0/6
+# Duration: 2:25:28.528755
+######################################################################
+
+######################################################################
+# RQ2: Attribute Inference Runner
+# Model: bert
+# Attribute: age
+# GPU: 1
+# Total experiments: 6
+######################################################################
+
+[1/6] Starting...
+
+======================================================================
+[18:28:42] Running: rq2_wpp_se_bert_age
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=1 python -u experiments_rq2_attribute_inference.py --method wpp_se --model bert...
+Log: rq2_wpp_se_bert_age.log
+[SUCCESS] Completed: rq2_wpp_se_bert_age.log
+
+[2/6] Starting...
+
+======================================================================
+[18:53:27] Running: rq2_magnitude_bert_age
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=1 python -u experiments_rq2_attribute_inference.py --method magnitude --model b...
+Log: rq2_magnitude_bert_age.log
+[SUCCESS] Completed: rq2_magnitude_bert_age.log
+
+[3/6] Starting...
+
+======================================================================
+[19:17:09] Running: rq2_random_bert_age
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=1 python -u experiments_rq2_attribute_inference.py --method random --model bert...
+Log: rq2_random_bert_age.log
+[SUCCESS] Completed: rq2_random_bert_age.log
+
+[4/6] Starting...
+
+======================================================================
+[19:40:44] Running: rq2_dense_bert_age
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=1 python -u experiments_rq2_attribute_inference.py --method dense --model bert-...
+Log: rq2_dense_bert_age.log
+[SUCCESS] Completed: rq2_dense_bert_age.log
+
+[5/6] Starting...
+
+======================================================================
+[20:04:41] Running: rq2_ablation_gates_only_bert_age
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=1 python -u experiments_rq2_attribute_inference.py --method ablation_gates_only...
+Log: rq2_ablation_gates_only_bert_age.log
+[SUCCESS] Completed: rq2_ablation_gates_only_bert_age.log
+
+[6/6] Starting...
+
+======================================================================
+[20:28:51] Running: rq2_ablation_projection_only_bert_age
+======================================================================
+Command: CUDA_VISIBLE_DEVICES=1 python -u experiments_rq2_attribute_inference.py --method ablation_projection...
+Log: rq2_ablation_projection_only_bert_age.log
+[SUCCESS] Completed: rq2_ablation_projection_only_bert_age.log
+
+######################################################################
+# COMPLETED
+# Success: 6/6
+# Failed: 0/6
+# Duration: 2:24:19.626140
+######################################################################
