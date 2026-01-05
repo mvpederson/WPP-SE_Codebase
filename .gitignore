@@ -1,2 +1,6 @@
 blog_authorship_*/train/*.arrow
 wikitext_train.jsonl
+blog_authorship_*/train/*.arrow
+wikitext_train.jsonl
+*.log
+__pycache__/
